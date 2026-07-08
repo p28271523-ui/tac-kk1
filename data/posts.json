@@ -1,0 +1,256 @@
+{
+  "_README": "Insights（行业洞察/ブログ）記事データ（三語）。編集後 `node scripts/build-blog.js` を実行して一覧・記事ページ・RSS・sitemapを再生成。status:'published'のみ公開。bodyはブロック配列：{\"h2\":\"...\"} 見出し / {\"p\":\"...\"} 段落 / {\"ul\":[...]} 箇条書き / {\"quote\":\"...\"} 引用。中文の初稿だけ送っていただければ三語化します。",
+  "categories": {
+    "market": { "ja": "市場動向", "en": "Market", "zh": "市场动态" },
+    "career": { "ja": "キャリア", "en": "Career", "zh": "职业发展" },
+    "tech":   { "ja": "技術トレンド", "en": "Tech Trends", "zh": "技术趋势" }
+  },
+  "posts": [
+    {
+      "id": "japan-it-job-market-2026",
+      "status": "published",
+      "category": "market",
+      "date": "2026-07-09",
+      "author": "TAC 編集部",
+      "ja": {
+        "title": "2026年 日本IT転職市場の動向：エンジニア需要・年収・これからの3年",
+        "excerpt": "2023年からの変化を振り返りつつ、2026年の日本ITエンジニア市場の需要・年収トレンドと、転職で有利になるポイントを整理します。",
+        "body": [
+          { "h2": "2023年から2026年へ：何が変わったか" },
+          { "p": "慢性的なIT人材不足を背景に、この3年でDX・クラウド移行・そして生成AIの実装が一気に進みました。とくに2024年以降は、PoC（実証実験）から本番導入へと企業の関心が移り、「作れる人材」への需要がさらに高まっています。" },
+          { "h2": "いま需要が高い領域" },
+          { "ul": [
+            "クラウド／SRE・基盤自動化（AWS・GCP・Azure、Kubernetes、IaC）",
+            "データ／AI・LLM（RAG、MLOps、データ基盤）",
+            "セキュリティ（ゼロトラスト、コンプライアンス対応）",
+            "モバイル／フィンテック、組み込み・車載、SAP/ERP"
+          ] },
+          { "h2": "年収トレンド" },
+          { "p": "専門性の高い領域（AI・セキュリティ・クラウド）では年収レンジが上振れしています。ミドル層でおおむね500〜800万円、シニアで800〜1,100万円、リード／アーキテクトクラスでは1,100万円以上も珍しくありません（領域・企業により変動）。" },
+          { "h2": "転職で有利になる3つのポイント" },
+          { "ul": [
+            "日本語＋英語のバイリンガル力（ブリッジ・グローバル案件で特に評価）",
+            "クラウド／AIの「実装・運用」経験（キーワードだけでなく成果で語れること）",
+            "上流工程やチームマネジメントの経験"
+          ] },
+          { "h2": "これからの3年" },
+          { "p": "生成AIの普及により、定型的な実装は自動化が進む一方で、要件を定義し品質を担保できる人材、そして「AIを使いこなす」開発者の価値はむしろ上昇します。学び続ける姿勢が、これまで以上にキャリアの差になります。" },
+          { "quote": "つながる才能、未来に力を。市場の変化を、あなたのキャリアの追い風に。" }
+        ]
+      },
+      "en": {
+        "title": "Japan's IT Job Market in 2026: Engineer Demand, Salaries and the Next Three Years",
+        "excerpt": "Looking back on the changes since 2023, we summarise 2026 demand and salary trends for IT engineers in Japan — and what gives you an edge when changing jobs.",
+        "body": [
+          { "h2": "From 2023 to 2026: what changed" },
+          { "p": "Against a backdrop of chronic IT talent shortage, the past three years have seen DX, cloud migration and — most recently — generative-AI implementation accelerate sharply. Since 2024, corporate focus has shifted from PoCs to production, pushing demand for engineers who can actually build even higher." },
+          { "h2": "Where demand is highest now" },
+          { "ul": [
+            "Cloud / SRE and platform automation (AWS, GCP, Azure, Kubernetes, IaC)",
+            "Data / AI & LLM (RAG, MLOps, data platforms)",
+            "Security (zero-trust, compliance)",
+            "Mobile / fintech, embedded & automotive, SAP/ERP"
+          ] },
+          { "h2": "Salary trends" },
+          { "p": "Salary ranges are trending upward in specialised areas (AI, security, cloud). Mid-level roles are broadly ¥6–8M, senior ¥8–11M, and lead/architect roles ¥11M and above are not uncommon (varying by field and company)." },
+          { "h2": "Three things that give you an edge" },
+          { "ul": [
+            "Bilingual Japanese + English (especially valued for bridge and global projects)",
+            "Hands-on cloud / AI build & operate experience (results, not just keywords)",
+            "Upstream (requirements) and team-management experience"
+          ] },
+          { "h2": "The next three years" },
+          { "p": "As generative AI spreads, routine implementation will increasingly be automated — while engineers who can define requirements, ensure quality and make the most of AI will only become more valuable. A commitment to continuous learning will matter more than ever." },
+          { "quote": "Connect talent, empowering futures — let the market shift work in your favour." }
+        ]
+      },
+      "zh": {
+        "title": "2026 年日本 IT 转职市场：工程师需求、年薪与未来三年",
+        "excerpt": "回顾 2023 年以来的变化，梳理 2026 年日本 IT 工程师市场的需求与年薪趋势，以及转职时的加分项。",
+        "body": [
+          { "h2": "从 2023 到 2026：变化了什么" },
+          { "p": "在 IT 人才长期短缺的背景下，过去三年 DX、云迁移，以及最近的生成式 AI 落地明显加速。尤其 2024 年之后，企业关注点从 PoC 转向生产落地，对「能交付」的人才需求进一步升高。" },
+          { "h2": "当前需求最旺的领域" },
+          { "ul": [
+            "云／SRE 与基础设施自动化（AWS、GCP、Azure、Kubernetes、IaC）",
+            "数据／AI 与 LLM（RAG、MLOps、数据平台）",
+            "信息安全（零信任、合规）",
+            "移动／金融科技、嵌入式・汽车电子、SAP/ERP"
+          ] },
+          { "h2": "年薪趋势" },
+          { "p": "在高专业度领域（AI、安全、云）年薪区间上移。中级大致 600〜800 万日元，高级 800〜1,100 万日元，Lead／架构师 1,100 万日元以上也不罕见（因领域与公司而异）。" },
+          { "h2": "转职时的三个加分项" },
+          { "ul": [
+            "中日英／日英双语能力（在桥梁与全球化项目中尤其受青睐）",
+            "云／AI 的「落地与运维」经验（用成果说话，而非只堆关键词）",
+            "上游（需求）与团队管理经验"
+          ] },
+          { "h2": "未来三年" },
+          { "p": "随着生成式 AI 普及，定型化实现会更多被自动化；而能定义需求、保障质量、并「用好 AI」的工程师，价值只会更高。持续学习的心态，将比以往更能拉开职业差距。" },
+          { "quote": "连接人才，赋能未来——让市场的变化，成为你职业的顺风。" }
+        ]
+      }
+    },
+    {
+      "id": "foreign-it-engineers-working-in-japan",
+      "status": "published",
+      "category": "career",
+      "date": "2026-06-18",
+      "author": "TAC 編集部",
+      "ja": {
+        "title": "外国籍ITエンジニアが日本で働くには：ビザ・言語・年収・キャリアパス",
+        "excerpt": "就労ビザ、日本語要件、年収の目安、キャリアの築き方まで。日本で働きたいITエンジニアが最初に知っておきたい基本を整理します。",
+        "body": [
+          { "h2": "就労ビザ（技術・人文知識・国際業務）" },
+          { "p": "IT職の多くは在留資格「技術・人文知識・国際業務」で就労します。関連分野の学位、または一定の実務経験が要件です。要件を満たせば「高度専門職」ポイント制で在留期間や手続きが優遇される場合もあります。" },
+          { "h2": "日本語はどこまで必要か" },
+          { "p": "開発中心のポジションはN3〜N2から挑戦できるケースが多く、ブリッジSE・PM・顧客対応ではN2〜N1が有利です。近年は英語のみで働ける現場も増えていますが、日本語ができるほど選択肢と年収は広がります。" },
+          { "h2": "年収の目安" },
+          { "ul": [
+            "ミドル：おおむね 500〜800万円",
+            "シニア：800〜1,100万円",
+            "リード／アーキテクト：1,100万円〜（領域・企業による）"
+          ] },
+          { "h2": "キャリアの築き方" },
+          { "ul": [
+            "得意領域（クラウド・AI・組み込み等）を明確にする",
+            "日本語を継続的に学び、コミュニケーションの幅を広げる",
+            "実装からブリッジ・PM・アーキテクトへと上流に展開する"
+          ] },
+          { "h2": "私たちの支援" },
+          { "p": "Tech Allianceには、ビザ・文化・日本の商習慣を理解したバイリンガルのコンサルタントが在籍しています。あなたの強みを日本市場で最大限に活かせるよう、応募から入社後まで伴走します。" }
+        ]
+      },
+      "en": {
+        "title": "Working in Japan as a Foreign IT Engineer: Visa, Language, Salary and Career Path",
+        "excerpt": "From work visas and Japanese-language requirements to salary benchmarks and how to build a career — the essentials for IT engineers who want to work in Japan.",
+        "body": [
+          { "h2": "Work visa (Engineer / Specialist in Humanities / International Services)" },
+          { "p": "Most IT roles are performed under the “Engineer / Specialist in Humanities / International Services” status of residence, which requires a related degree or a certain amount of practical experience. Those who qualify may benefit from the Highly-Skilled Professional points system, with preferential treatment for period of stay and procedures." },
+          { "h2": "How much Japanese do you need?" },
+          { "p": "Development-focused roles are often open from N3–N2, while bridge SE, PM and client-facing roles favour N2–N1. English-only workplaces are increasingly common, but stronger Japanese widens your options and salary." },
+          { "h2": "Salary benchmarks" },
+          { "ul": [
+            "Mid-level: roughly ¥6–8M",
+            "Senior: ¥8–11M",
+            "Lead / architect: ¥11M and above (varies by field and company)"
+          ] },
+          { "h2": "How to build your career" },
+          { "ul": [
+            "Clarify your specialty (cloud, AI, embedded, etc.)",
+            "Keep learning Japanese to broaden how you can contribute",
+            "Grow upstream — from implementation to bridge, PM and architect roles"
+          ] },
+          { "h2": "How we help" },
+          { "p": "Tech Alliance has bilingual consultants who understand visas, culture and Japanese business customs. We support you from application through onboarding so your strengths shine in the Japanese market." }
+        ]
+      },
+      "zh": {
+        "title": "外国籍 IT 工程师如何在日本工作：签证、语言、年薪与职业路径",
+        "excerpt": "从工作签证、日语要求，到年薪参考与职业发展路径——想在日本工作的 IT 工程师最先需要了解的基础。",
+        "body": [
+          { "h2": "工作签证（技术・人文知识・国际业务）" },
+          { "p": "大多数 IT 岗位以「技术・人文知识・国际业务」在留资格工作，要求相关领域学位或一定实务经验。符合条件者还可通过「高度专门职」积分制，在在留期限与手续上获得优待。" },
+          { "h2": "日语需要到什么程度" },
+          { "p": "以开发为主的岗位，很多从 N3〜N2 即可尝试；桥梁 SE、PM、客户对接则 N2〜N1 更有优势。近年只用英语也能工作的现场在增加，但日语越好，选择与年薪空间越大。" },
+          { "h2": "年薪参考" },
+          { "ul": [
+            "中级：约 600〜800 万日元",
+            "高级：800〜1,100 万日元",
+            "Lead／架构师：1,100 万日元以上（因领域与公司而异）"
+          ] },
+          { "h2": "职业发展路径" },
+          { "ul": [
+            "明确自己的擅长领域（云、AI、嵌入式等）",
+            "持续学习日语，拓宽沟通与贡献的边界",
+            "从实现向桥梁、PM、架构师等上游延伸"
+          ] },
+          { "h2": "我们的支持" },
+          { "p": "Tech Alliance 拥有熟悉签证、文化与日本商务习惯的双语顾问，从投递到入职全程陪伴，助您的优势在日本市场充分发挥。" }
+        ]
+      }
+    },
+    {
+      "id": "it-roles-rising-in-the-ai-era",
+      "status": "published",
+      "category": "tech",
+      "date": "2026-05-21",
+      "author": "TAC 編集部",
+      "ja": {
+        "title": "AI時代に価値が上がるIT職種と、いま身につけるべきスキル",
+        "excerpt": "生成AIの普及で需要が伸びる職種と、エンジニアがいま磨くべきスキルを、現場の採用動向から整理します。",
+        "body": [
+          { "h2": "価値が上がる職種" },
+          { "ul": [
+            "AI／MLエンジニア、LLMアプリ開発",
+            "データエンジニア、MLOps／プラットフォームエンジニア",
+            "セキュリティエンジニア",
+            "AIを使いこなすフルスタック／プロダクトエンジニア"
+          ] },
+          { "h2": "いま身につけるべきスキル" },
+          { "ul": [
+            "LLM／RAG・エージェントの実装、プロンプト設計",
+            "クラウドネイティブ（Kubernetes、IaC、CI/CD）",
+            "データ基盤の設計・運用",
+            "セキュリティとコンプライアンスの意識"
+          ] },
+          { "h2": "「AIに代替される」ではなく「AIを使う」" },
+          { "p": "定型的なコード生成は自動化が進みます。しかし、曖昧な要件を整理し、設計判断を下し、品質と安全性を担保する仕事はむしろ重要になります。AIは代替ではなく、優秀なエンジニアの生産性を何倍にもする道具です。" },
+          { "h2": "学び続ける人が強い" },
+          { "p": "技術の賞味期限が短くなるいま、特定のフレームワークよりも「学び方」と「基礎（アルゴリズム・設計・セキュリティ）」が効きます。新しいツールを恐れず試す人が、これからの市場で選ばれます。" },
+          { "quote": "無限の可能性を受け入れる——AIを味方に、できることを増やそう。" }
+        ]
+      },
+      "en": {
+        "title": "IT Roles Rising in the AI Era — and the Skills to Build Now",
+        "excerpt": "The roles growing in demand as generative AI spreads, and the skills engineers should sharpen now, based on real hiring trends.",
+        "body": [
+          { "h2": "Roles gaining value" },
+          { "ul": [
+            "AI / ML engineers and LLM application developers",
+            "Data engineers, MLOps / platform engineers",
+            "Security engineers",
+            "Full-stack / product engineers who make the most of AI"
+          ] },
+          { "h2": "Skills to build now" },
+          { "ul": [
+            "LLM / RAG and agent implementation, prompt design",
+            "Cloud-native (Kubernetes, IaC, CI/CD)",
+            "Designing and operating data platforms",
+            "Security and compliance awareness"
+          ] },
+          { "h2": "Not “replaced by AI” but “using AI”" },
+          { "p": "Routine code generation will increasingly be automated. But the work of clarifying vague requirements, making design decisions, and ensuring quality and safety only grows in importance. AI is not a replacement — it is a tool that multiplies a good engineer's productivity." },
+          { "h2": "Those who keep learning win" },
+          { "p": "As technologies expire faster, your “way of learning” and fundamentals (algorithms, design, security) matter more than any single framework. Those unafraid to try new tools will be the ones chosen by tomorrow's market." },
+          { "quote": "Embrace the infinite — make AI your ally and expand what you can do." }
+        ]
+      },
+      "zh": {
+        "title": "AI 时代身价上涨的 IT 职种，以及现在该练的技能",
+        "excerpt": "结合真实招聘趋势，梳理生成式 AI 普及下需求上升的职种，以及工程师现在应打磨的技能。",
+        "body": [
+          { "h2": "身价上涨的职种" },
+          { "ul": [
+            "AI／ML 工程师、LLM 应用开发",
+            "数据工程师、MLOps／平台工程师",
+            "信息安全工程师",
+            "善用 AI 的全栈／产品工程师"
+          ] },
+          { "h2": "现在该练的技能" },
+          { "ul": [
+            "LLM／RAG 与 Agent 的落地、Prompt 设计",
+            "云原生（Kubernetes、IaC、CI/CD）",
+            "数据平台的设计与运维",
+            "安全与合规意识"
+          ] },
+          { "h2": "不是「被 AI 取代」，而是「用好 AI」" },
+          { "p": "定型化的代码生成会越来越自动化；但厘清模糊需求、做出设计取舍、保障质量与安全的工作，反而更重要。AI 不是替代，而是让优秀工程师效率倍增的工具。" },
+          { "h2": "持续学习者更强" },
+          { "p": "当技术保质期越来越短，「学习方法」与基础（算法、设计、安全）比任何单一框架都更管用。敢于尝试新工具的人，会被未来的市场选中。" },
+          { "quote": "拥抱无限可能——让 AI 成为你的伙伴，扩展你的能力边界。" }
+        ]
+      }
+    }
+  ]
+}

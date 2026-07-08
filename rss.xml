@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Tech Alliance Consultancy — インサイト</title>
+  <link>https://www.tacjob.com/insights.html</link>
+  <atom:link href="https://www.tacjob.com/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>日本のIT転職・採用市場、技術トレンド、キャリアのヒントをお届けします。</description>
+  <language>ja</language>
+  <item>
+    <title>2026年 日本IT転職市場の動向：エンジニア需要・年収・これからの3年</title>
+    <link>https://www.tacjob.com/insights/japan-it-job-market-2026.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/insights/japan-it-job-market-2026.html</guid>
+    <category>市場動向</category>
+    <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
+    <description>2023年からの変化を振り返りつつ、2026年の日本ITエンジニア市場の需要・年収トレンドと、転職で有利になるポイントを整理します。</description>
+  </item>
+  <item>
+    <title>外国籍ITエンジニアが日本で働くには：ビザ・言語・年収・キャリアパス</title>
+    <link>https://www.tacjob.com/insights/foreign-it-engineers-working-in-japan.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/insights/foreign-it-engineers-working-in-japan.html</guid>
+    <category>キャリア</category>
+    <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+    <description>就労ビザ、日本語要件、年収の目安、キャリアの築き方まで。日本で働きたいITエンジニアが最初に知っておきたい基本を整理します。</description>
+  </item>
+  <item>
+    <title>AI時代に価値が上がるIT職種と、いま身につけるべきスキル</title>
+    <link>https://www.tacjob.com/insights/it-roles-rising-in-the-ai-era.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/insights/it-roles-rising-in-the-ai-era.html</guid>
+    <category>技術トレンド</category>
+    <pubDate>Thu, 21 May 2026 00:00:00 GMT</pubDate>
+    <description>生成AIの普及で需要が伸びる職種と、エンジニアがいま磨くべきスキルを、現場の採用動向から整理します。</description>
+  </item>
+</channel>
+</rss>

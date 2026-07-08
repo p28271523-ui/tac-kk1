@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Tech Alliance Consultancy — Insights</title>
+  <link>https://www.tacjob.com/en/insights.html</link>
+  <atom:link href="https://www.tacjob.com/en/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>Insights on Japan's IT job market, technology trends and career tips.</description>
+  <language>en</language>
+  <item>
+    <title>Japan's IT Job Market in 2026: Engineer Demand, Salaries and the Next Three Years</title>
+    <link>https://www.tacjob.com/en/insights/japan-it-job-market-2026.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/en/insights/japan-it-job-market-2026.html</guid>
+    <category>Market</category>
+    <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
+    <description>Looking back on the changes since 2023, we summarise 2026 demand and salary trends for IT engineers in Japan — and what gives you an edge when changing jobs.</description>
+  </item>
+  <item>
+    <title>Working in Japan as a Foreign IT Engineer: Visa, Language, Salary and Career Path</title>
+    <link>https://www.tacjob.com/en/insights/foreign-it-engineers-working-in-japan.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/en/insights/foreign-it-engineers-working-in-japan.html</guid>
+    <category>Career</category>
+    <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+    <description>From work visas and Japanese-language requirements to salary benchmarks and how to build a career — the essentials for IT engineers who want to work in Japan.</description>
+  </item>
+  <item>
+    <title>IT Roles Rising in the AI Era — and the Skills to Build Now</title>
+    <link>https://www.tacjob.com/en/insights/it-roles-rising-in-the-ai-era.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/en/insights/it-roles-rising-in-the-ai-era.html</guid>
+    <category>Tech Trends</category>
+    <pubDate>Thu, 21 May 2026 00:00:00 GMT</pubDate>
+    <description>The roles growing in demand as generative AI spreads, and the skills engineers should sharpen now, based on real hiring trends.</description>
+  </item>
+</channel>
+</rss>

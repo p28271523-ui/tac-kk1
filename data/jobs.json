@@ -1,0 +1,894 @@
+{
+  "_README": "求人データ（三語）。編集後 `node scripts/build-jobs.js` を実行。status:'open'のみ公開。employmentType: FULL_TIME|CONTRACTOR|TEMPORARY|PART_TIME。remote: no|hybrid|full。flag(任意): top|urgent|new|hot。salary省略時は応相談表示。",
+  "categories": {
+    "mobile": {
+      "ja": "モバイル開発",
+      "en": "Mobile Development",
+      "zh": "移动端开发"
+    },
+    "embedded": {
+      "ja": "組み込み・車載",
+      "en": "Embedded & Automotive",
+      "zh": "嵌入式・汽车电子"
+    },
+    "ai": {
+      "ja": "AI・機械学習",
+      "en": "AI & Machine Learning",
+      "zh": "AI・机器学习"
+    },
+    "cloud": {
+      "ja": "クラウド・SRE",
+      "en": "Cloud & SRE",
+      "zh": "云计算・SRE"
+    },
+    "security": {
+      "ja": "セキュリティ",
+      "en": "Security",
+      "zh": "信息安全"
+    },
+    "sap": {
+      "ja": "SAP・ERP",
+      "en": "SAP / ERP",
+      "zh": "SAP・ERP"
+    },
+    "mainframe": {
+      "ja": "メインフレーム",
+      "en": "Mainframe",
+      "zh": "大型机"
+    }
+  },
+  "jobs": [
+    {
+      "id": "fintech-mobile-app-developer-tokyo",
+      "status": "open",
+      "category": "mobile",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "iOS / Swift",
+        "Android / Kotlin",
+        "Flutter",
+        "React Native",
+        "FinTech"
+      ],
+      "flag": "top",
+      "ja": {
+        "title": "フィンテック — モバイルアプリ開発エンジニア（iOS + Android）",
+        "summary": "金融・デジタルアセット領域のiOS/Androidアプリを開発するモバイルエンジニア（日本語N2以上）。",
+        "responsibilities": [
+          "金融・デジタルアセットプラットフォームのiOS・Androidアプリ開発・保守",
+          "フィンテック/デジタルアセットアプリの要件分析と技術設計に参画",
+          "高品質なコードを作成し、パフォーマンス最適化とUX向上を実現",
+          "アプリのテスト、リリース、および継続的なメンテナンス・改善を担当",
+          "バックエンドチームと連携し、API連携とデータ交換を完了",
+          "モバイル技術の最新動向を把握し、製品アーキテクチャを継続的に最適化"
+        ],
+        "requirements": [
+          "日本語N2以上、日常の技術コミュニケーションと文書作成が可能",
+          "モバイル開発経験3年以上、iOS（Swift/Objective-C）とAndroid（Kotlin/Java）を精通",
+          "金融、デジタルアセット、または暗号通貨アプリ開発経験がある",
+          "モバイルセキュリティ基準、データ暗号化、プライバシー保護に詳しい",
+          "クロスプラットフォーム開発経験（Flutter/React Native）がある方優先",
+          "日本企業プロジェクト経験またはフィンテック業界経験がある方優先"
+        ]
+      },
+      "en": {
+        "title": "FinTech — Mobile App Developer (iOS + Android)",
+        "summary": "Mobile engineer building iOS & Android apps for fintech and digital-asset platforms (JLPT N2+).",
+        "responsibilities": [
+          "Develop and maintain iOS and Android mobile applications for financial/digital asset platforms",
+          "Participate in requirement analysis and technical solution design for FinTech/Digital Asset apps",
+          "Write high-quality code, optimize performance, and enhance user experience",
+          "Handle app testing, release, and ongoing maintenance iterations",
+          "Collaborate with backend teams to complete API integration and data exchange",
+          "Track emerging mobile technologies and continuously optimize product architecture"
+        ],
+        "requirements": [
+          "Japanese N2 or above, capable of daily technical communication and documentation",
+          "3+ years of mobile development experience, proficient in iOS (Swift/Objective-C) and Android (Kotlin/Java)",
+          "Experience in financial, digital asset, or cryptocurrency app development",
+          "Familiar with mobile security standards, data encryption, and privacy protection",
+          "Cross-platform development experience (Flutter/React Native) is a plus",
+          "Experience with Japanese enterprise projects or FinTech background preferred"
+        ]
+      },
+      "zh": {
+        "title": "金融科技 — 移动端开发工程师（iOS + Android）",
+        "summary": "为金融与数字资产平台开发 iOS/Android 应用的移动端工程师（日语N2以上）。",
+        "responsibilities": [
+          "负责公司移动端产品的iOS与Android双平台开发",
+          "参与金融/数字资产类App的需求分析与技术方案设计",
+          "编写高质量代码，进行性能优化与用户体验提升",
+          "负责App的测试、发布及后续维护迭代",
+          "与后端团队协作，完成API对接与数据交互",
+          "跟踪移动端新技术趋势，持续优化产品架构"
+        ],
+        "requirements": [
+          "日语N2及以上，能进行日常技术沟通与文档编写",
+          "3年以上移动端开发经验，精通iOS（Swift/Objective-C）和Android（Kotlin/Java）",
+          "有金融、数字资产或加密货币行业App开发经验",
+          "熟悉移动端安全规范，了解数据加密与隐私保护",
+          "具备跨平台开发经验（Flutter/React Native）者优先",
+          "有日本企业项目经验或金融科技背景者优先"
+        ]
+      }
+    },
+    {
+      "id": "automotive-bridge-engineer-tokyo",
+      "status": "open",
+      "category": "embedded",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "hybrid",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "C / C++",
+        "ECU",
+        "RTOS",
+        "Bridge SE",
+        "日本語N2"
+      ],
+      "flag": "top",
+      "ja": {
+        "title": "自動車電子 — Bridge Engineer（組み込みプロジェクト）",
+        "summary": "自動車電子の組み込みプロジェクトで、日本常駐とインドリモートを繋ぐ技術ブリッジ（日本語N2以上）。",
+        "responsibilities": [
+          "組み込みプロジェクトにおける技術ブリッジとして、日本常駐とインドリモート開発チームの調整",
+          "ECU組み込みシステムの設計、開発、テストに参画",
+          "設計仕様書、テスト報告書などの技術文書を作成",
+          "顧客の技術レビューと問題解決を支援",
+          "プロジェクト進捗を管理し、納品品質とスケジュールを確保",
+          "技術窓口として、顧客にプロジェクト状況を報告しフィードバックを収集"
+        ],
+        "requirements": [
+          "日本語N2以上、流暢な日本語コミュニケーション能力（聞く・話す・読む・書く）",
+          "組み込み開発経験3年以上、ECU・自動車電子システムに精通",
+          "C/C++開発能力があり、組み込みRTOSの知識がある",
+          "チーム横断/越境コラボレーション経験があり、コミュニケーション能力に優れる",
+          "日本企業プロジェクト経験がある方優先"
+        ]
+      },
+      "en": {
+        "title": "Automotive Electronics — Bridge Engineer (Embedded Systems)",
+        "summary": "Technical bridge for automotive embedded projects, coordinating Japan on-site and India remote teams (N2+).",
+        "responsibilities": [
+          "Serve as technical bridge, coordinating between Japan on-site and India remote development teams",
+          "Participate in ECU embedded system design, development, and testing",
+          "Write technical documentation including design specifications and test reports",
+          "Assist clients with technical reviews and issue troubleshooting",
+          "Track project progress, ensuring delivery quality and timelines",
+          "Act as technical point of contact, reporting project status to clients and gathering feedback"
+        ],
+        "requirements": [
+          "Japanese N2 or above, fluent in Japanese communication (speaking, listening, reading, writing)",
+          "3+ years of embedded development experience, familiar with ECU and automotive electronics",
+          "Proficient in C/C++, knowledge of embedded RTOS",
+          "Cross-team/cross-border collaboration experience with strong communication skills",
+          "Experience with Japanese enterprise projects preferred"
+        ]
+      },
+      "zh": {
+        "title": "汽车电子 — Bridge Engineer（嵌入式项目）",
+        "summary": "汽车电子嵌入式项目的技术桥梁，协调日本现场与印度远程团队（日语N2以上）。",
+        "responsibilities": [
+          "负责嵌入式项目中的技术桥梁工作，协调日本现场与印度远程开发团队沟通",
+          "参与ECU嵌入式系统的设计、开发与测试",
+          "编写技术文档，包括设计规格书、测试报告等",
+          "协助客户进行技术评审与问题排查",
+          "跟进项目进度，确保交付质量与时间节点",
+          "作为技术窗口，向客户汇报项目状态并收集反馈"
+        ],
+        "requirements": [
+          "日语N2以上，具备流利的日语沟通能力（听说读写）",
+          "3年以上嵌入式开发经验，熟悉ECU、汽车电子系统",
+          "具备C/C++开发能力，了解嵌入式RTOS",
+          "有跨团队/跨国协作经验，沟通能力强",
+          "有日本企业项目经验者优先"
+        ]
+      }
+    },
+    {
+      "id": "automotive-validation-engineer-tokyo",
+      "status": "open",
+      "category": "embedded",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "Embedded Testing",
+        "C / C++",
+        "CAN / LIN",
+        "ECU"
+      ],
+      "ja": {
+        "title": "自動車電子 — 検証エンジニア",
+        "summary": "ECU組み込みソフトの機能検証・テストを担う検証エンジニア（日本語N3以上）。",
+        "responsibilities": [
+          "ECU組み込みソフトウェアの機能検証とテストを担当",
+          "テストケースを作成し、単体テスト・結合テスト・システムテストを実施",
+          "テスト結果を分析し、欠陥の特定と修正追跡を行う",
+          "検証報告書を作成し、テストカバレッジ基準を満たすことを確保",
+          "開発チームと緊密に連携し、問題のクローズを推進",
+          "テストプロセスの最適化に参画し、検証効率を向上"
+        ],
+        "requirements": [
+          "日本語N3以上、日常の業務コミュニケーションが可能",
+          "ソフトウェア検証/テスト経験2年以上、組み込みテストプロセスに精通",
+          "C/C++を理解し、コードを読みテストスクリプトを作成できる",
+          "CAN/LINなどの車載通信プロトコルに詳しい方優先",
+          "日本プロジェクトまたは自動車業界経験がある方優先"
+        ]
+      },
+      "en": {
+        "title": "Automotive Electronics — Validation Engineer",
+        "summary": "Validation engineer for ECU embedded-software functional verification and testing (N3+).",
+        "responsibilities": [
+          "Responsible for ECU embedded software functional verification and testing",
+          "Write test cases, execute unit tests, integration tests, and system tests",
+          "Analyze test results, identify and track defect resolution",
+          "Write validation reports, ensuring test coverage meets standards",
+          "Collaborate closely with development teams to drive issue closure",
+          "Participate in test process optimization to improve verification efficiency"
+        ],
+        "requirements": [
+          "Japanese N3 or above, capable of daily business communication",
+          "2+ years of software verification/testing experience, familiar with embedded testing processes",
+          "Understanding of C/C++, able to read code and write test scripts",
+          "Familiar with CAN/LIN and other automotive communication protocols preferred",
+          "Experience with Japanese projects or automotive industry preferred"
+        ]
+      },
+      "zh": {
+        "title": "汽车电子 — 验证工程师",
+        "summary": "负责 ECU 嵌入式软件功能验证与测试的验证工程师（日语N3以上）。",
+        "responsibilities": [
+          "负责ECU嵌入式软件的功能验证与测试",
+          "编写测试用例，执行单元测试、集成测试及系统测试",
+          "分析测试结果，定位并跟踪缺陷修复",
+          "编写验证报告，确保测试覆盖率达标",
+          "与开发团队紧密协作，推动问题闭环",
+          "参与测试流程优化，提升验证效率"
+        ],
+        "requirements": [
+          "日语N3以上，能进行日常业务沟通",
+          "2年以上软件验证/测试经验，熟悉嵌入式测试流程",
+          "了解C/C++，能阅读代码并编写测试脚本",
+          "熟悉CAN/LIN等车载通信协议者优先",
+          "有日本项目或汽车行业经验者优先"
+        ]
+      }
+    },
+    {
+      "id": "ai-platform-fullstack-architect-tokyo",
+      "status": "open",
+      "category": "ai",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "Vue / React",
+        "Node.js",
+        "Python",
+        "Go",
+        "Microservices"
+      ],
+      "flag": "hot",
+      "salary": {
+        "min": 7000000,
+        "max": 11000000,
+        "currency": "JPY",
+        "unit": "YEAR"
+      },
+      "ja": {
+        "title": "AIプラットフォーム — フルスタックエンジニア / プラットフォームアーキテクト",
+        "summary": "AIプラットフォームのアーキテクチャと全スタック開発を主導し、5名チームを率いるコアエンジニア（ビジネス日本語）。",
+        "responsibilities": [
+          "コアプラットフォームの技術アーキテクチャ設計とシステム開発を担当",
+          "技術選定を主導し、AIネイティブ環境の構築と導入を推進",
+          "5人チーム（日本人3名）を率い、日中技術連携を調整",
+          "高品質なコードを作成し、コードレビューと技術指導を実施",
+          "製品要件分析に参画し、ビジネスニーズを技術ソリューションに変換",
+          "初期メンバーとして、技術意思決定と株式配分の議論に参画"
+        ],
+        "requirements": [
+          "ビジネスレベルの日本語、技術会議を独立して主催できる",
+          "フルスタック開発経験5年以上、日本企業プロジェクト経験がある",
+          "最新フロントエンドフレームワーク（Vue/React）およびバックエンド技術（Node.js/Python/Go）を精通",
+          "プラットフォーム級製品アーキテクチャ経験があり、マイクロサービスとクラウドネイティブを理解",
+          "AI/MLプロジェクト実装経験がある方優先",
+          "Legacy Java/PHPのみの方は応募をお控えください"
+        ]
+      },
+      "en": {
+        "title": "AI Platform — Fullstack Engineer / Platform Architect",
+        "summary": "Core engineer leading AI-platform architecture and fullstack development, managing a team of five (business Japanese).",
+        "responsibilities": [
+          "Design and develop core platform technical architecture",
+          "Lead technology selection, drive AI-native environment setup and implementation",
+          "Lead a 5-person team (3 Japanese), coordinate China-Japan technical collaboration",
+          "Write high-quality code, conduct code reviews and technical guidance",
+          "Participate in product requirement analysis, translating business needs into technical solutions",
+          "As an early member, participate in technical decision-making and equity discussions"
+        ],
+        "requirements": [
+          "Business-level Japanese, capable of independently hosting technical meetings",
+          "5+ years of fullstack development experience, with Japanese enterprise project experience",
+          "Proficient in modern frontend frameworks (Vue/React) and backend technologies (Node.js/Python/Go)",
+          "Platform-level product architecture experience, understanding of microservices and cloud-native",
+          "AI/ML project implementation experience preferred",
+          "Candidates with only Legacy Java/PHP experience need not apply"
+        ]
+      },
+      "zh": {
+        "title": "AI平台 — 全栈工程师 / 平台架构师",
+        "summary": "主导 AI 平台架构与全栈开发、带领5人团队的核心工程师（日语商务级）。",
+        "responsibilities": [
+          "负责公司核心平台的技术架构设计与系统开发",
+          "主导技术选型，推动AI原生环境的搭建与落地",
+          "带领5人团队（3名日本人），协调中日技术协作",
+          "编写高质量代码，进行Code Review与技术指导",
+          "参与产品需求分析，将业务需求转化为技术方案",
+          "作为早期成员，参与技术决策与股权分配讨论"
+        ],
+        "requirements": [
+          "日语商务水平，能独立主持技术会议",
+          "5年以上全栈开发经验，有日本企业项目经验",
+          "精通现代前端框架（Vue/React）及后端技术（Node.js/Python/Go）",
+          "有平台级产品架构经验，了解微服务与云原生",
+          "有AI/ML项目落地经验者优先",
+          "仅会Legacy Java/PHP者请勿投递"
+        ]
+      }
+    },
+    {
+      "id": "ai-platform-infra-security-sre-tokyo",
+      "status": "open",
+      "category": "cloud",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "AWS / GCP / Azure",
+        "SRE"
+      ],
+      "flag": "hot",
+      "salary": {
+        "min": 7000000,
+        "max": 11000000,
+        "currency": "JPY",
+        "unit": "YEAR"
+      },
+      "ja": {
+        "title": "AIプラットフォーム — インフラ＋セキュリティアーキテクト（SRE）",
+        "summary": "AIプラットフォームのインフラとセキュリティ・コンプライアンスをゼロから構築するSRE／セキュリティアーキテクト。",
+        "responsibilities": [
+          "インフラアーキテクチャをゼロから構築し、CI/CD、監視、ログシステムを含む",
+          "セキュリティコンプライアンス体制を構築し、日本上場企業監査基準への適合を確保",
+          "クラウドネイティブアーキテクチャ（AWS/GCP/Azure）を設計・実装",
+          "運用文書とRunbookを作成し、標準化された運用プロセスを確立",
+          "セキュリティインシデント対応と脆弱性修正を主導",
+          "技術権威として、チームのインフラ方向性を指導"
+        ],
+        "requirements": [
+          "日本語で技術文書（Runbookレベル）を作成でき、会話レベルの話せる能力",
+          "DevOps/SRE経験5年以上、ゼロからイチのアーキテクチャ経験がある",
+          "Kubernetes、Docker、Terraformなどのクラウドネイティブツールを精通",
+          "日本のサイバーセキュリティ法、個人情報保護法および関連コンプライアンス要件に精通",
+          "上場企業監査経験またはセキュリティ認証（CISSP/CEH）がある方優先",
+          "クラウドネイティブ経験またはセキュリティコンプライアンス概念がない方は応募をお控えください"
+        ]
+      },
+      "en": {
+        "title": "AI Platform — Infra + Security Architect (SRE)",
+        "summary": "SRE / security architect building AI-platform infrastructure and compliance from scratch (technical-writing Japanese).",
+        "responsibilities": [
+          "Build infrastructure architecture from scratch, including CI/CD, monitoring, and logging systems",
+          "Establish security compliance systems, ensuring alignment with Japanese listed company audit standards",
+          "Design and implement cloud-native architecture (AWS/GCP/Azure)",
+          "Write operational documentation and Runbooks, establish standardized operational processes",
+          "Lead security incident response and vulnerability remediation",
+          "Serve as technical authority, guiding team infrastructure direction"
+        ],
+        "requirements": [
+          "Japanese capable of writing technical documentation (Runbook level), conversational speaking ability",
+          "5+ years of DevOps/SRE experience, with from-0-to-1 architecture experience",
+          "Proficient in Kubernetes, Docker, Terraform, and other cloud-native tools",
+          "Familiar with Japanese cybersecurity laws, personal information protection laws, and related compliance requirements",
+          "Listed company audit experience or security certifications (CISSP/CEH) preferred",
+          "Candidates without cloud-native experience or security compliance concepts need not apply"
+        ]
+      },
+      "zh": {
+        "title": "AI平台 — 基础设施+安全架构师（SRE）",
+        "summary": "从0搭建 AI 平台基础设施与安全合规体系的 SRE / 安全架构师（日语可写技术文档）。",
+        "responsibilities": [
+          "从0搭建公司基础设施架构，包括CI/CD、监控、日志系统",
+          "负责安全合规体系建设，确保符合日本上市公司审计标准",
+          "设计并实施云原生架构（AWS/GCP/Azure）",
+          "编写运维文档与Runbook，建立标准化运维流程",
+          "主导安全事件响应与漏洞修复",
+          "作为技术权威，指导团队基础设施方向"
+        ],
+        "requirements": [
+          "日语能撰写技术文档（Runbook级别），口语可沟通",
+          "5年以上DevOps/SRE经验，有从0到1架构经验",
+          "精通Kubernetes、Docker、Terraform等云原生工具",
+          "熟悉日本网络安全法、个人信息保护法及相关合规要求",
+          "有上市公司审计经验或安全认证（CISSP/CEH）者优先",
+          "无云原生经验或安全合规概念者请勿投递"
+        ]
+      }
+    },
+    {
+      "id": "fintech-information-security-manager-tokyo",
+      "status": "open",
+      "category": "security",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "ISO 27001",
+        "NIST",
+        "CISSP / CISM",
+        "InfoSec",
+        "FinTech"
+      ],
+      "flag": "urgent",
+      "ja": {
+        "title": "フィンテック — 情報セキュリティマネージャー",
+        "summary": "フィンテック企業の情報セキュリティ体制とFSA対応を統括する情報セキュリティマネージャー（流暢な日本語）。",
+        "responsibilities": [
+          "社内情報セキュリティ管理システムの構築と維持を担当",
+          "情報セキュリティポリシー、基準、手順を策定・実行",
+          "セキュリティリスク評価、ペネトレーションテスト、脆弱性管理を主導",
+          "金融庁（FSA）および関連規制への適合を確保",
+          "セキュリティ研修を組織し、組織全体のセキュリティ意識を向上",
+          "セキュリティインシデントに対応し、緊急対応と事後分析を実施"
+        ],
+        "requirements": [
+          "流暢な日本語、セキュリティ報告書を作成し日本の規制当局とコミュニケーションできる",
+          "情報セキュリティ管理経験5年以上、金融業界のバックグラウンドがある",
+          "ISO 27001、NISTなどのセキュリティフレームワークに精通",
+          "CISM/CISSPなどのセキュリティ認証を保有している方優先",
+          "日本の金融または暗号通貨業界経験がある方優先"
+        ]
+      },
+      "en": {
+        "title": "FinTech — Information Security Manager",
+        "summary": "Information Security Manager owning the ISMS and FSA compliance at a fintech company (fluent Japanese).",
+        "responsibilities": [
+          "Build and maintain company information security management systems",
+          "Develop and execute information security policies, standards, and procedures",
+          "Lead security risk assessments, penetration testing, and vulnerability management",
+          "Ensure compliance with Japan Financial Services Agency (FSA) and related regulations",
+          "Organize security training to enhance organization-wide security awareness",
+          "Respond to security incidents, conduct emergency response and post-incident analysis"
+        ],
+        "requirements": [
+          "Fluent Japanese, capable of writing security reports and communicating with Japanese regulators",
+          "5+ years of information security management experience, with financial industry background",
+          "Familiar with ISO 27001, NIST, and other security frameworks",
+          "CISM/CISSP or other security certifications preferred",
+          "Experience with Japanese financial or cryptocurrency industries preferred"
+        ]
+      },
+      "zh": {
+        "title": "金融科技 — 信息安全经理",
+        "summary": "负责金融科技公司信息安全体系与 FSA 合规的信息安全经理（日语流利）。",
+        "responsibilities": [
+          "负责公司信息安全管理体系的建设与维护",
+          "制定并执行信息安全策略、标准与流程",
+          "主导安全风险评估、渗透测试及漏洞管理",
+          "确保符合日本金融厅（FSA）及相关法规要求",
+          "组织安全培训，提升全员安全意识",
+          "应对安全事件，进行应急响应与事后分析"
+        ],
+        "requirements": [
+          "日语流利，能撰写安全报告及与日本监管机构沟通",
+          "5年以上信息安全管理经验，有金融行业背景",
+          "熟悉ISO 27001、NIST等安全框架",
+          "持有CISM/CISSP等安全认证者优先",
+          "有日本金融或加密货币行业经验者优先"
+        ]
+      }
+    },
+    {
+      "id": "sap-consultant-fico-sd-mm-tokyo",
+      "status": "open",
+      "category": "sap",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "SAP",
+        "FICO",
+        "SD",
+        "MM",
+        "S/4HANA"
+      ],
+      "flag": "new",
+      "ja": {
+        "title": "多国籍企業 — SAPコンサルタント（FICO/SD/MMモジュール）",
+        "summary": "SAP（FICO/SD/MM）の導入・最適化を担い、S/4HANA経験を持つコンサルタント（日本語N2以上）。",
+        "responsibilities": [
+          "SAPシステム（FICO/SD/MMモジュール）の導入、設定、最適化を担当",
+          "ビジネス要件を分析し、SAPソリューションを設計・設定",
+          "機能仕様書、テストスクリプト、ユーザ操作マニュアルを作成",
+          "日常運用をサポートし、ユーザ問題の対応とシステム障害のトラブルシューティング",
+          "SAPアップグレード、移行、統合プロジェクトに参画し、円滑な移行を確保",
+          "エンドユーザをトレーニングし、システム利用効率とデータ品質を向上"
+        ],
+        "requirements": [
+          "日本語N2以上、独立した業務コミュニケーションと文書作成が可能",
+          "SAP導入経験5年以上、FICO/SD/MMのうち少なくとも1モジュールを精通",
+          "S/4HANAプロジェクト経験があり、SAPベストプラクティスを理解",
+          "日本の会計基準またはサプライチェーン業務に詳しい方優先",
+          "日本企業SAPプロジェクト経験またはSAP認証を保有している方優先",
+          "優れた部門横断コミュニケーションとプロジェクト管理能力"
+        ]
+      },
+      "en": {
+        "title": "Multinational Enterprise — SAP Consultant (FICO/SD/MM)",
+        "summary": "SAP consultant implementing and optimising FICO/SD/MM with S/4HANA experience (N2+).",
+        "responsibilities": [
+          "Implement, configure, and optimize SAP systems (FICO/SD/MM modules)",
+          "Analyze business requirements, design SAP solutions, and perform system configuration",
+          "Write functional specifications, test scripts, and user operation manuals",
+          "Support daily operations, handle user issues, and troubleshoot system failures",
+          "Participate in SAP upgrades, migrations, and integration projects, ensuring smooth transitions",
+          "Train end-users to improve system utilization efficiency and data quality"
+        ],
+        "requirements": [
+          "Japanese N2 or above, capable of independent business communication and documentation",
+          "5+ years of SAP implementation experience, proficient in at least one of FICO/SD/MM modules",
+          "S/4HANA project experience, understanding of SAP best practices",
+          "Familiar with Japanese accounting standards or supply chain processes preferred",
+          "Experience with Japanese enterprise SAP projects or SAP certifications preferred",
+          "Strong cross-departmental communication and project management skills"
+        ]
+      },
+      "zh": {
+        "title": "跨国企业 — SAP顾问（FICO/SD/MM模块）",
+        "summary": "负责 SAP（FICO/SD/MM）实施与优化的顾问，具备 S/4HANA 经验（日语N2以上）。",
+        "responsibilities": [
+          "负责SAP系统（FICO/SD/MM模块）的实施、配置与优化",
+          "分析业务需求，设计SAP解决方案并进行系统配置",
+          "编写功能规格书、测试脚本及用户操作手册",
+          "支持日常运维，处理用户问题并进行系统故障排查",
+          "参与SAP升级、迁移及集成项目，确保平稳过渡",
+          "培训终端用户，提升系统使用效率与数据质量"
+        ],
+        "requirements": [
+          "日语N2以上，能独立进行业务沟通与文档编写",
+          "5年以上SAP实施经验，精通FICO/SD/MM至少一个模块",
+          "有S/4HANA项目经验，了解SAP最佳实践",
+          "熟悉日本会计准则或供应链流程者优先",
+          "有日本企业SAP项目经验或SAP认证者优先",
+          "具备良好的跨部门沟通与项目管理能力"
+        ]
+      }
+    },
+    {
+      "id": "foreign-bank-cobol-developer-guangzhou",
+      "status": "open",
+      "category": "mainframe",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "広州",
+          "en": "Guangzhou",
+          "zh": "广州"
+        },
+        "region": "Guangdong",
+        "country": "CN"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "COBOL",
+        "JCL",
+        "DB2",
+        "CICS",
+        "IMS"
+      ],
+      "flag": "top",
+      "ja": {
+        "title": "外資銀行 — COBOL開発エンジニア（常駐）",
+        "summary": "外資銀行のコアシステムを担うCOBOL開発エンジニア（広州常駐、日本語不問・英語歓迎）。",
+        "responsibilities": [
+          "外資銀行のコアシステムのCOBOLプログラム開発・保守を担当",
+          "JCLジョブ制御言語を作成し、バッチ処理ジョブを管理",
+          "DB2データベース操作とパフォーマンス最適化を実施",
+          "CICS/IMSオンライン取引システムの開発・デバッグに参画",
+          "技術文書を作成し、コード品質とシステム安定性を確保",
+          "プロジェクトチームと連携し、システムアップグレードと移行タスクを完了"
+        ],
+        "requirements": [
+          "COBOL/Mainframe開発経験3年以上、銀行/金融プロジェクトのバックグラウンドがある方優先",
+          "COBOL、JCL、DB2、CICS、IMS技術スタックを精通",
+          "日本語不問、英語流暢な方優先",
+          "優れた問題分析と解決能力",
+          "外資銀行または大規模ITアウトソーシングプロジェクト経験がある方優先"
+        ]
+      },
+      "en": {
+        "title": "Foreign Bank — COBOL Developer (On-site)",
+        "summary": "COBOL developer for a foreign bank's core systems, on-site in Guangzhou (no Japanese required, English a plus).",
+        "responsibilities": [
+          "Develop and maintain COBOL programs for foreign bank core systems",
+          "Write JCL job control language, manage batch processing jobs",
+          "Perform DB2 database operations and performance optimization",
+          "Participate in CICS/IMS online transaction system development and debugging",
+          "Write technical documentation, ensuring code quality and system stability",
+          "Coordinate with project teams to complete system upgrades and migration tasks"
+        ],
+        "requirements": [
+          "3+ years of COBOL/Mainframe development experience, banking/financial project background preferred",
+          "Proficient in COBOL, JCL, DB2, CICS, IMS technology stack",
+          "No Japanese requirement, fluent English preferred",
+          "Strong problem analysis and resolution capabilities",
+          "Experience with foreign banks or large IT outsourcing projects preferred"
+        ]
+      },
+      "zh": {
+        "title": "外资银行 — COBOL开发工程师（驻场）",
+        "summary": "外资银行核心系统 COBOL 开发工程师（广州驻场，日语不限、英语优先）。",
+        "responsibilities": [
+          "负责外资银行核心系统的COBOL程序开发与维护",
+          "编写JCL作业控制语言，管理批处理作业",
+          "进行DB2数据库操作与性能优化",
+          "参与CICS/IMS在线交易系统的开发与调试",
+          "编写技术文档，确保代码质量与系统稳定性",
+          "配合项目团队完成系统升级与迁移任务"
+        ],
+        "requirements": [
+          "3年以上COBOL/Mainframe开发经验，银行/金融项目背景优先",
+          "精通COBOL、JCL、DB2、CICS、IMS等技术栈",
+          "日语无要求，英文流利者优先",
+          "具备良好的问题分析与解决能力",
+          "有外资银行或大型IT外包项目经验者优先"
+        ]
+      }
+    },
+    {
+      "id": "ai-fullstack-engineer-china",
+      "status": "open",
+      "category": "ai",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "上海／北京／リモート",
+          "en": "Shanghai / Beijing / Remote",
+          "zh": "上海／北京／远程"
+        },
+        "region": "Shanghai",
+        "country": "CN"
+      },
+      "remote": "full",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "RAG",
+        "LLM",
+        "Vue / React"
+      ],
+      "flag": "new",
+      "ja": {
+        "title": "AIイノベーション — AIフルスタックエンジニア",
+        "summary": "LLM/RAGを統合し、AIアプリを全スタックで開発するエンジニア（上海／北京／リモート）。",
+        "responsibilities": [
+          "AIアプリケーションのフルスタック開発、フロントエンドインターフェースとバックエンドサービスを含む",
+          "LLM/NLPモデルを統合し、インテリジェントダイアログとテキスト処理機能を実現",
+          "RAGシステムを設計・開発し、企業ナレッジベースを構築",
+          "システムパフォーマンスを最適化し、高同時接続シナリオでの安定性を確保",
+          "アルゴリズムチームと連携し、モデル能力を製品機能に変換",
+          "技術文書を作成し、コードレビューとチームトレーニングに参画"
+        ],
+        "requirements": [
+          "フルスタック開発経験3年以上、AIプロジェクト実装経験がある",
+          "Pythonを精通し、PyTorch/TensorFlowフレームワークに精通",
+          "RAG、AgentフレームワークおよびLLM API統合に精通",
+          "フロントエンド開発能力（Vue/React）があり、製品インターフェースを独立して完成できる",
+          "LLMファインチューニングまたはPrompt Engineering経験がある方優先"
+        ]
+      },
+      "en": {
+        "title": "AI Innovation — AI Fullstack Engineer",
+        "summary": "Fullstack engineer building AI applications with LLM/RAG integration (Shanghai/Beijing/remote).",
+        "responsibilities": [
+          "Fullstack development of AI applications, including frontend interfaces and backend services",
+          "Integrate LLM/NLP models to implement intelligent dialogue and text processing features",
+          "Design and develop RAG systems, build enterprise knowledge bases",
+          "Optimize system performance, ensuring stability under high-concurrency scenarios",
+          "Collaborate with algorithm teams to translate model capabilities into product features",
+          "Write technical documentation, participate in code reviews and team training"
+        ],
+        "requirements": [
+          "3+ years of fullstack development experience, with AI project implementation experience",
+          "Proficient in Python, familiar with PyTorch/TensorFlow frameworks",
+          "Familiar with RAG, Agent frameworks, and LLM API integration",
+          "Frontend development capabilities (Vue/React), able to independently complete product interfaces",
+          "LLM fine-tuning or Prompt Engineering experience preferred"
+        ]
+      },
+      "zh": {
+        "title": "AI创新 — AI全栈工程师",
+        "summary": "集成 LLM/RAG、独立完成 AI 应用全栈开发的工程师（上海/北京/远程）。",
+        "responsibilities": [
+          "负责AI应用的全栈开发，包括前端界面与后端服务",
+          "集成LLM/NLP模型，实现智能对话与文本处理功能",
+          "设计并开发RAG系统，构建企业知识库",
+          "优化系统性能，确保高并发场景下的稳定性",
+          "与算法团队协作，将模型能力转化为产品功能",
+          "编写技术文档，参与代码评审与团队培训"
+        ],
+        "requirements": [
+          "3年以上全栈开发经验，有AI项目落地经验",
+          "精通Python，熟悉PyTorch/TensorFlow等框架",
+          "熟悉RAG、Agent框架及LLM API集成",
+          "具备前端开发能力（Vue/React），能独立完成产品界面",
+          "有LLM微调或Prompt Engineering经验者优先"
+        ]
+      }
+    },
+    {
+      "id": "ai-tech-lead-china",
+      "status": "open",
+      "category": "ai",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "上海／北京／リモート",
+          "en": "Shanghai / Beijing / Remote",
+          "zh": "上海／北京／远程"
+        },
+        "region": "Shanghai",
+        "country": "CN"
+      },
+      "remote": "full",
+      "datePosted": "2026-07-08",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "LLM",
+        "NLP",
+        "CV",
+        "AI Architecture",
+        "Team Lead"
+      ],
+      "flag": "new",
+      "ja": {
+        "title": "AIイノベーション — AI技術責任者",
+        "summary": "AI技術チームを率い、製品アーキテクチャと技術戦略を統括するAI技術責任者（上海／北京／リモート）。",
+        "responsibilities": [
+          "AI技術チームの管理と構築を担当し、技術戦略を策定",
+          "AI製品アーキテクチャ設計を主導し、技術方向性と品質を管理",
+          "最先端AI技術を評価・導入し、技術革新を推進",
+          "アルゴリズム、エンジニアリング、製品チームを調整し、期日通りの納品を確保",
+          "チームメンバーの成長を指導し、技術共有とトレーニングを実施",
+          "社内技術意思決定に参画し、経営層に技術的アドバイスを提供"
+        ],
+        "requirements": [
+          "AI領域経験5年以上、技術チーム管理経験2年以上",
+          "LLM、NLP、CVなどのAI技術原理と応用シナリオを深く理解",
+          "大規模AIプロジェクトのアーキテクチャ設計と実装経験がある",
+          "優れた技術的視野とチーム管理能力",
+          "有名AI企業またはオープンソースプロジェクトへの貢献経験がある方優先"
+        ]
+      },
+      "en": {
+        "title": "AI Innovation — AI Tech Lead",
+        "summary": "AI Tech Lead managing the AI team and owning product architecture and technical strategy (Shanghai/Beijing/remote).",
+        "responsibilities": [
+          "Manage and build AI technical teams, formulate technical strategy",
+          "Lead AI product architecture design, control technical direction and quality",
+          "Evaluate and introduce cutting-edge AI technologies, drive innovation",
+          "Coordinate algorithm, engineering, and product teams to ensure on-time delivery",
+          "Guide team member growth, conduct technical sharing and training",
+          "Participate in company technical decision-making, provide advice to management"
+        ],
+        "requirements": [
+          "5+ years of AI domain experience, 2+ years of technical team management experience",
+          "Deep understanding of LLM, NLP, CV, and other AI technology principles and application scenarios",
+          "Experience in large-scale AI project architecture design and implementation",
+          "Excellent technical vision and team management capabilities",
+          "Experience with well-known AI companies or open-source project contributions preferred"
+        ]
+      },
+      "zh": {
+        "title": "AI创新 — AI技术负责人",
+        "summary": "管理 AI 技术团队、主导产品架构与技术战略的 AI 技术负责人（上海/北京/远程）。",
+        "responsibilities": [
+          "负责AI技术团队的管理与建设，制定技术战略",
+          "主导AI产品架构设计，把控技术方向与质量",
+          "评估并引入前沿AI技术，推动技术创新",
+          "协调算法、工程、产品团队，确保项目按时交付",
+          "指导团队成员成长，进行技术分享与培训",
+          "参与公司技术决策，为管理层提供技术建议"
+        ],
+        "requirements": [
+          "5年以上AI领域经验，2年以上技术团队管理经验",
+          "深入理解LLM、NLP、CV等AI技术原理与应用场景",
+          "具备大型AI项目架构设计与落地经验",
+          "优秀的技术视野与团队管理能力",
+          "有知名AI公司或开源项目贡献者优先"
+        ]
+      }
+    }
+  ]
+}

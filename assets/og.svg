@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2545"/><stop offset=".55" stop-color="#0e2c56"/><stop offset="1" stop-color="#123f74"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#1d6fe0"/>
+    </linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7cc6ff"/><stop offset="1" stop-color="#4dd6c9"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1200" height="1200" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="1200" fill="url(#grid)"/>
+  <circle cx="1060" cy="360" r="250" fill="#38bdf8" opacity="0.10"/>
+  <circle cx="120" cy="880" r="220" fill="#0ea5a4" opacity="0.10"/>
+
+  <!-- banner content, vertically centred inside the 1200x1200 square (y offset 285) -->
+  <g transform="translate(0,285)">
+    <g transform="translate(90,84)">
+      <rect x="0" y="0" width="88" height="88" rx="21" fill="url(#mark)"/>
+      <path d="M26 38h36M44 38v30" fill="none" stroke="#7cc6ff" stroke-width="6" stroke-linecap="round"/>
+      <text x="44" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="800" fill="#ffffff">TAC</text>
+      <text x="110" y="38" font-family="Arial,sans-serif" font-size="33" font-weight="800" fill="#ffffff">Tech Alliance Consultancy</text>
+      <text x="112" y="70" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#9fb6d4">TAC TOKYO · IT &amp; ENGINEERING TALENT</text>
+    </g>
+    <text x="90" y="322" font-family="Arial,sans-serif" font-size="70" font-weight="800" fill="#ffffff">Connect Talent,</text>
+    <text x="90" y="404" font-family="Arial,sans-serif" font-size="70" font-weight="800" fill="url(#grad)">Empowering Futures</text>
+    <text x="92" y="462" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="26" font-weight="500" fill="#9fb6d4">IT・エンジニア専門の人材紹介・エグゼクティブサーチ・人材派遣</text>
+    <g transform="translate(90,512)">
+      <rect x="0" y="0" width="486" height="60" rx="14" fill="#ffffff"/>
+      <circle cx="34" cy="30" r="10" fill="#0ea5a4"/>
+      <text x="58" y="25" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="15" font-weight="600" fill="#64748b">労働者派遣事業許可番号</text>
+      <text x="58" y="48" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#0b2545">派13-318670</text>
+      <text x="318" y="37" font-family="Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="1" fill="#0ea5a4">NEW · 取得</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ｜Tech Alliance Consultancy（TAC TOKYO）</title>
+<meta name="description" content="Tech Alliance Consultancy へのお問い合わせ。採用・キャリアのご相談はお問い合わせフォーム、お電話（03-6772-8514）、メール（info@tacjob.com）で承ります。東京・シンガポール・香港・上海・南京・西安の拠点情報。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.tacjob.com/contact.html">
+<link rel="alternate" hreflang="ja" href="https://www.tacjob.com/contact.html">
+<link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/contact.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/contact.html">
+<link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tech Alliance Consultancy">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:title" content="お問い合わせ｜Tech Alliance Consultancy（TAC TOKYO）">
+<meta property="og:description" content="Tech Alliance Consultancy へのお問い合わせ。採用・キャリアのご相談はお問い合わせフォーム、お電話（03-6772-8514）、メール（info@tacjob.com）で承ります。東京・シンガポール・香港・上海・南京・西安の拠点情報。">
+<meta property="og:url" content="https://www.tacjob.com/contact.html">
+<meta property="og:image" content="https://www.tacjob.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="お問い合わせ｜Tech Alliance Consultancy（TAC TOKYO）">
+<meta name="twitter:description" content="Tech Alliance Consultancy へのお問い合わせ。採用・キャリアのご相談はお問い合わせフォーム、お電話（03-6772-8514）、メール（info@tacjob.com）で承ります。東京・シンガポール・香港・上海・南京・西安の拠点情報。">
+<meta name="twitter:image" content="https://www.tacjob.com/assets/og.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Tech Alliance Consultancy ホーム">
+      <span class="brand__mark">TAC</span>
+      <span class="brand__text">
+        <span class="brand__name">Tech Alliance</span>
+        <span class="brand__tag">Consultancy · TAC TOKYO</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="メインメニュー">
+      <a href="index.html">トップ</a>
+      <a href="services.html">サービス</a>
+      <a href="company.html">会社概要</a>
+      <a href="jobs.html">求人情報</a>
+      <a href="insights.html">インサイト</a>
+      <a href="contact.html" class="active">お問い合わせ</a>
+      <a href="contact.html" class="btn btn-primary nav-cta">ご相談はこちら</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:0367728514" class="header-tel">
+        <span class="header-tel__num">03-6772-8514</span>
+        <span class="header-tel__hours">受付 9:00–18:00</span>
+      </a>
+      <a href="contact.html" class="btn btn-primary">お問い合わせ</a>
+      <div class="lang-switch" aria-label="Language">
+        <a href="contact.html" class="active" hreflang="ja" lang="ja">JA</a>
+        <a href="en/contact.html" hreflang="en" lang="en">EN</a>
+        <a href="zh/contact.html" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      </div>
+      <button class="nav-toggle" aria-label="メニューを開閉" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="container page-hero__inner">
+    <span class="page-hero__en">CONTACT US</span>
+    <h1 class="page-hero__title">お問い合わせ</h1>
+    <p class="page-hero__lead">
+      弊社およびサービスに関するご質問は、こちらからご連絡ください。
+      できるだけ早く返信できるよう最善を尽くします。
+    </p>
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="index.html">トップ</a><span>/</span>お問い合わせ
+    </nav>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Form -->
+      <div class="reveal">
+        <form class="form" id="contact-form" novalidate
+              data-lang="ja"
+              data-endpoint="/api/contact"
+              method="POST">
+          <div class="form__msg" role="status" aria-live="polite"></div>
+          <!-- Honeypot: hidden from users, catches bots -->
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="【Web問い合わせ】TAC お問い合わせ">
+          <div class="form__row two">
+            <div>
+              <label for="f-name">お名前 <span class="req">必須</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="f-company">会社名</label>
+              <input id="f-company" name="company" type="text" autocomplete="organization">
+            </div>
+          </div>
+          <div class="form__row two">
+            <div>
+              <label for="f-email">メールアドレス <span class="req">必須</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div>
+              <label for="f-tel">電話番号</label>
+              <input id="f-tel" name="tel" type="tel" autocomplete="tel">
+            </div>
+          </div>
+          <div class="form__row">
+            <label for="f-subject">件名 <span class="req">必須</span></label>
+            <input id="f-subject" name="subject" type="text" required>
+          </div>
+          <div class="form__row">
+            <label for="f-message">お問い合わせ内容 <span class="req">必須</span></label>
+            <textarea id="f-message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">
+            送信する
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <p class="form__note">
+            送信ボタンを押すと、ご利用のメールソフトが起動します。うまく起動しない場合は、
+            <a href="mailto:info@tacjob.com">info@tacjob.com</a> まで直接ご連絡ください。
+            ご入力いただいた個人情報は、<a href="privacy-policy.html">個人情報保護方針</a>に基づき適切に取り扱います。
+          </p>
+        </form>
+      </div>
+
+      <!-- Contact info -->
+      <div class="reveal d1">
+        <div class="info-block">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> お電話</h3>
+          <p><a href="tel:0367728514" class="em" style="font-size:1.25rem;font-family:var(--font-en)">03-6772-8514</a><br>受付時間：平日 9:00–18:00</p>
+        </div>
+        <div class="info-block">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round"/></svg> メール</h3>
+          <p><a href="mailto:info@tacjob.com" class="em">info@tacjob.com</a></p>
+        </div>
+        <div class="info-block">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp / LINE</h3>
+          <p><span class="em" style="font-family:var(--font-en)">+81 70 1358 9016</span></p>
+        </div>
+        <div class="info-block">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z" stroke-linejoin="round"/><circle cx="12" cy="10" r="3"/></svg> 日本本社</h3>
+          <p>〒121-0064　東京都足立区保木間 1-4-17</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFFICES ============ -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head text-center reveal">
+      <span class="eyebrow">OUR OFFICES</span>
+      <h2 class="section-title">拠点一覧</h2>
+      <p class="section-sub">アジア主要都市に広がるネットワークで、国境を越えた人材ソリューションを提供します。</p>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="office-list reveal">
+        <div class="office">
+          <div class="office__name"><span class="office__flag sg">SG</span>シンガポール本社</div>
+          <div class="office__addr">51 Goldhill Plaza, #22-03, Singapore 308900</div>
+          <div class="office__en">Tech Alliance Consultancy Services Pte. Ltd.（UEN: 201334507D）</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag jp">JP</span>日本本社（足立オフィス）</div>
+          <div class="office__addr">〒121-0064　東京都足立区保木間 1-4-17</div>
+          <div class="office__en">Tech Alliance Consultancy Services Japan</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag jp">JP</span>プロジェクトマネジメントオフィス（PMO・本郷）</div>
+          <div class="office__addr">〒113-0033　東京都文京区本郷 3-40-10　三正ビル 2F</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag cn">CN</span>上海支社</div>
+          <div class="office__addr">上海市虹口区邯鄲路 43 号　中観産業園</div>
+          <div class="office__en">Tech Alliance 上海</div>
+        </div>
+      </div>
+      <div class="office-list reveal d1">
+        <div class="office">
+          <div class="office__name"><span class="office__flag hk">HK</span>香港支社</div>
+          <div class="office__addr">7/F, K11 ATELIER, Victoria Dockside, 18 Salisbury Road, Tsim Sha Tsui, Hong Kong</div>
+          <div class="office__en">Tech Alliance Consultancy Services Hong Kong</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag cn">CN</span>南京支社</div>
+          <div class="office__addr">南京市秦淮区中山南路 49 号　商貿世紀広場 17A3 室</div>
+          <div class="office__en">Tech Alliance 南京</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag cn">CN</span>西安支社</div>
+          <div class="office__addr">陝西省西安市未央区　正尚国際金融広場 B座 1009 室</div>
+          <div class="office__en">Tech Alliance 西安</div>
+        </div>
+        <div class="office" style="background:linear-gradient(150deg,#eef5ff,#e3fbf7);border-color:#d5e3f5">
+          <div class="office__name"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#1d6fe0" stroke-width="2" style="margin-right:2px"><path d="M2 12h20M12 2c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9S9.5 4.6 12 2z"/><circle cx="12" cy="12" r="10"/></svg>グローバルネットワーク</div>
+          <div class="office__addr">シンガポール・日本・香港・中国・インド・マレーシア・インドネシアを結ぶ全8デリバリー拠点。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="Tech Alliance Consultancy ホーム">
+          <span class="brand__mark">TAC</span>
+          <span class="brand__text">
+            <span class="brand__name">Tech Alliance</span>
+            <span class="brand__tag">Consultancy · TAC TOKYO</span>
+          </span>
+        </a>
+        <p class="footer-about">
+          IT・エンジニア領域に特化した、アジアの人材紹介・人材派遣会社。
+          つながる才能、未来に力を。Tech Alliance株式会社（TAC TOKYO）が運営しています。
+        </p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/techalliancesg" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.5 8.65 22 10.6 22 14v7h-4v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.38 1.6-2.38 3.27V21H9z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>サービス</h4>
+        <ul>
+          <li><a href="services.html#perm">人材紹介・ヘッドハンティング</a></li>
+          <li><a href="services.html#exec">エグゼクティブサーチ</a></li>
+          <li><a href="services.html#dispatch">人材派遣（労働者派遣）</a></li>
+          <li><a href="jobs.html">求人情報</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>会社案内</h4>
+        <ul>
+          <li><a href="company.html">会社概要</a></li>
+          <li><a href="company.html#team">メンバー紹介</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+          <li><a href="privacy-policy.html">個人情報保護方針</a></li>
+          <li><a href="privacy-handling.html">個人情報のお取扱いについて</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4>お問い合わせ</h4>
+        <p>〒121-0064<br>東京都足立区保木間 1-4-17</p>
+        <p>TEL：<span class="em">03-6772-8514</span><br>受付時間 9:00–18:00</p>
+        <p>Email：<a href="mailto:info@tacjob.com" class="em">info@tacjob.com</a></p>
+      </div>
+    </div>
+
+    <div class="footer-licenses">
+      <span class="footer-lic">労働者派遣事業許可番号：<strong>派13-318670</strong><span class="tag">取得</span></span>
+      <span class="footer-lic">有料職業紹介事業許可番号：<strong>13-ユ-317654</strong></span>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> Tech Alliance株式会社（TAC TOKYO）. All rights reserved.</p>
+      <div class="links">
+        <a href="privacy-policy.html">個人情報保護方針</a>
+        <a href="privacy-handling.html">個人情報のお取扱い</a>
+        <a href="contact.html">お問い合わせ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

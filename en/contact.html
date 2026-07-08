@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact｜Tech Alliance Consultancy (TAC TOKYO)</title>
+<meta name="description" content="Contact Tech Alliance Consultancy. Reach us by form, phone (03-6772-8514) or email (info@tacjob.com). Offices in Tokyo, Singapore, Hong Kong, Shanghai, Nanjing and Xi'an.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.tacjob.com/en/contact.html">
+<link rel="alternate" hreflang="ja" href="https://www.tacjob.com/contact.html">
+<link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/contact.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/contact.html">
+<link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tech Alliance Consultancy">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:title" content="Contact｜Tech Alliance Consultancy (TAC TOKYO)">
+<meta property="og:description" content="Contact Tech Alliance Consultancy. Reach us by form, phone (03-6772-8514) or email (info@tacjob.com). Offices in Tokyo, Singapore, Hong Kong, Shanghai, Nanjing and Xi'an.">
+<meta property="og:url" content="https://www.tacjob.com/en/contact.html">
+<meta property="og:image" content="https://www.tacjob.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact｜Tech Alliance Consultancy (TAC TOKYO)">
+<meta name="twitter:description" content="Contact Tech Alliance Consultancy. Reach us by form, phone (03-6772-8514) or email (info@tacjob.com). Offices in Tokyo, Singapore, Hong Kong, Shanghai, Nanjing and Xi'an.">
+<meta name="twitter:image" content="https://www.tacjob.com/assets/og.png">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Tech Alliance Consultancy Home">
+      <span class="brand__mark">TAC</span>
+      <span class="brand__text">
+        <span class="brand__name">Tech Alliance</span>
+        <span class="brand__tag">Consultancy · TAC TOKYO</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="company.html">About</a>
+      <a href="jobs.html">Careers</a>
+      <a href="insights.html">Insights</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="contact.html" class="btn btn-primary nav-cta">Get in touch</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:0367728514" class="header-tel">
+        <span class="header-tel__num">03-6772-8514</span>
+        <span class="header-tel__hours">Mon–Fri 9:00–18:00</span>
+      </a>
+      <a href="contact.html" class="btn btn-primary">Contact</a>
+      <div class="lang-switch" aria-label="Language">
+        <a href="../contact.html" hreflang="ja" lang="ja">JA</a>
+        <a href="contact.html" class="active" hreflang="en" lang="en">EN</a>
+        <a href="../zh/contact.html" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="container page-hero__inner">
+    <span class="page-hero__en">CONTACT US</span>
+    <h1 class="page-hero__title">Contact</h1>
+    <p class="page-hero__lead">
+      For any questions about us or our services, please get in touch below. We'll do our best to reply as
+      soon as possible.
+    </p>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span>/</span>Contact
+    </nav>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="reveal">
+        <form class="form" id="contact-form" novalidate
+              data-lang="en"
+              data-endpoint="/api/contact"
+              method="POST">
+          <div class="form__msg" role="status" aria-live="polite"></div>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="[Web Inquiry] TAC Contact">
+          <div class="form__row two">
+            <div>
+              <label for="f-name">Name <span class="req">required</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="f-company">Company</label>
+              <input id="f-company" name="company" type="text" autocomplete="organization">
+            </div>
+          </div>
+          <div class="form__row two">
+            <div>
+              <label for="f-email">Email <span class="req">required</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div>
+              <label for="f-tel">Phone</label>
+              <input id="f-tel" name="tel" type="tel" autocomplete="tel">
+            </div>
+          </div>
+          <div class="form__row">
+            <label for="f-subject">Subject <span class="req">required</span></label>
+            <input id="f-subject" name="subject" type="text" required>
+          </div>
+          <div class="form__row">
+            <label for="f-message">Message <span class="req">required</span></label>
+            <textarea id="f-message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">
+            Send message
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <p class="form__note">
+            When you press send, your email app will open. If it doesn't, please contact
+            <a href="mailto:info@tacjob.com">info@tacjob.com</a> directly.
+            Your information is handled in accordance with our <a href="privacy-policy.html">Privacy Policy</a>.
+          </p>
+        </form>
+      </div>
+
+      <div class="reveal d1">
+        <div class="info-block">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Phone</h3>
+          <p><a href="tel:0367728514" class="em" style="font-size:1.25rem;font-family:var(--font-en)">03-6772-8514</a><br>Mon–Fri 9:00–18:00</p>
+        </div>
+        <div class="info-block">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round"/></svg> Email</h3>
+          <p><a href="mailto:info@tacjob.com" class="em">info@tacjob.com</a></p>
+        </div>
+        <div class="info-block">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp / LINE</h3>
+          <p><span class="em" style="font-family:var(--font-en)">+81 70 1358 9016</span></p>
+        </div>
+        <div class="info-block">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z" stroke-linejoin="round"/><circle cx="12" cy="10" r="3"/></svg> Head Office (Japan)</h3>
+          <p>1-4-17 Hokima, Adachi-ku, Tokyo 121-0064, Japan</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFFICES ============ -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head text-center reveal">
+      <span class="eyebrow">OUR OFFICES</span>
+      <h2 class="section-title">Our offices</h2>
+      <p class="section-sub">A network across Asia's major cities, delivering cross-border talent solutions.</p>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="office-list reveal">
+        <div class="office">
+          <div class="office__name"><span class="office__flag sg">SG</span>Singapore HQ</div>
+          <div class="office__addr">51 Goldhill Plaza, #22-03, Singapore 308900</div>
+          <div class="office__en">Tech Alliance Consultancy Services Pte. Ltd. (UEN: 201334507D)</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag jp">JP</span>Japan Head Office (Adachi)</div>
+          <div class="office__addr">1-4-17 Hokima, Adachi-ku, Tokyo 121-0064, Japan</div>
+          <div class="office__en">Tech Alliance Consultancy Services Japan</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag jp">JP</span>Project Management Office (PMO, Hongo)</div>
+          <div class="office__addr">Sansho Bldg. 2F, 3-40-10 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag cn">CN</span>Shanghai Branch</div>
+          <div class="office__addr">Zhongguan Industrial Park, 43 Handan Road, Hongkou District, Shanghai</div>
+          <div class="office__en">Tech Alliance Shanghai</div>
+        </div>
+      </div>
+      <div class="office-list reveal d1">
+        <div class="office">
+          <div class="office__name"><span class="office__flag hk">HK</span>Hong Kong Branch</div>
+          <div class="office__addr">7/F, K11 ATELIER, Victoria Dockside, 18 Salisbury Road, Tsim Sha Tsui, Hong Kong</div>
+          <div class="office__en">Tech Alliance Consultancy Services Hong Kong</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag cn">CN</span>Nanjing Branch</div>
+          <div class="office__addr">Room 17A3, Shangmao Century Plaza, 49 Zhongshan South Road, Qinhuai District, Nanjing</div>
+          <div class="office__en">Tech Alliance Nanjing</div>
+        </div>
+        <div class="office">
+          <div class="office__name"><span class="office__flag cn">CN</span>Xi'an Branch</div>
+          <div class="office__addr">Room 1009, Tower B, Zhengshang Int'l Financial Plaza, Weiyang District, Xi'an, Shaanxi</div>
+          <div class="office__en">Tech Alliance Xi&#39;an</div>
+        </div>
+        <div class="office" style="background:linear-gradient(150deg,#eef5ff,#e3fbf7);border-color:#d5e3f5">
+          <div class="office__name"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#1d6fe0" stroke-width="2" style="margin-right:2px"><path d="M2 12h20M12 2c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9S9.5 4.6 12 2z"/><circle cx="12" cy="12" r="10"/></svg>Global network</div>
+          <div class="office__addr">8 delivery centres connecting Singapore, Japan, Hong Kong, China, India, Malaysia and Indonesia.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="Tech Alliance Consultancy Home">
+          <span class="brand__mark">TAC</span>
+          <span class="brand__text">
+            <span class="brand__name">Tech Alliance</span>
+            <span class="brand__tag">Consultancy · TAC TOKYO</span>
+          </span>
+        </a>
+        <p class="footer-about">
+          A specialist IT &amp; engineering recruitment and staffing firm across Asia.
+          Connect talent, empowering futures. Operated by Tech Alliance Co., Ltd. (TAC TOKYO).
+        </p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/techalliancesg" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.5 8.65 22 10.6 22 14v7h-4v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.38 1.6-2.38 3.27V21H9z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#perm">Permanent Hiring &amp; Head Hunting</a></li>
+          <li><a href="services.html#exec">Executive Research</a></li>
+          <li><a href="services.html#dispatch">Contract Staffing (Dispatch)</a></li>
+          <li><a href="jobs.html">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="company.html">About Us</a></li>
+          <li><a href="company.html#team">Our Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="privacy-handling.html">Handling of Personal Information</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4>Contact</h4>
+        <p>1-4-17 Hokima, Adachi-ku,<br>Tokyo 121-0064, Japan</p>
+        <p>TEL: <span class="em">03-6772-8514</span><br>Mon–Fri 9:00–18:00</p>
+        <p>Email: <a href="mailto:info@tacjob.com" class="em">info@tacjob.com</a></p>
+      </div>
+    </div>
+
+    <div class="footer-licenses">
+      <span class="footer-lic">Worker Dispatch License: <strong>派13-318670</strong><span class="tag">NEW</span></span>
+      <span class="footer-lic">Employment Placement License: <strong>13-ユ-317654</strong></span>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> Tech Alliance Co., Ltd. (TAC TOKYO). All rights reserved.</p>
+      <div class="links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="privacy-handling.html">Personal Information</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

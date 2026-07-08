@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Tech Alliance Consultancy — 行业洞察</title>
+  <link>https://www.tacjob.com/zh/insights.html</link>
+  <atom:link href="https://www.tacjob.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>分享日本 IT 转职・招聘市场、技术趋势与职业建议。</description>
+  <language>zh-cn</language>
+  <item>
+    <title>2026 年日本 IT 转职市场：工程师需求、年薪与未来三年</title>
+    <link>https://www.tacjob.com/zh/insights/japan-it-job-market-2026.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh/insights/japan-it-job-market-2026.html</guid>
+    <category>市场动态</category>
+    <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
+    <description>回顾 2023 年以来的变化，梳理 2026 年日本 IT 工程师市场的需求与年薪趋势，以及转职时的加分项。</description>
+  </item>
+  <item>
+    <title>外国籍 IT 工程师如何在日本工作：签证、语言、年薪与职业路径</title>
+    <link>https://www.tacjob.com/zh/insights/foreign-it-engineers-working-in-japan.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh/insights/foreign-it-engineers-working-in-japan.html</guid>
+    <category>职业发展</category>
+    <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+    <description>从工作签证、日语要求，到年薪参考与职业发展路径——想在日本工作的 IT 工程师最先需要了解的基础。</description>
+  </item>
+  <item>
+    <title>AI 时代身价上涨的 IT 职种，以及现在该练的技能</title>
+    <link>https://www.tacjob.com/zh/insights/it-roles-rising-in-the-ai-era.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh/insights/it-roles-rising-in-the-ai-era.html</guid>
+    <category>技术趋势</category>
+    <pubDate>Thu, 21 May 2026 00:00:00 GMT</pubDate>
+    <description>结合真实招聘趋势，梳理生成式 AI 普及下需求上升的职种，以及工程师现在应打磨的技能。</description>
+  </item>
+</channel>
+</rss>

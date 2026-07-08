@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+.DS_Store
+
+# Claude Code preview tooling (not part of the website)
+.claude/

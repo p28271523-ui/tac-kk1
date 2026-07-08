@@ -1,0 +1,13 @@
+{
+  "name": "tac-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tech Alliance Consultancy (TAC TOKYO) corporate website + contact-form mail backend",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  }
+}
