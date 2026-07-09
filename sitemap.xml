@@ -169,38 +169,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://www.tacjob.com/insights.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights.html"/>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.tacjob.com/insights/japan-it-job-market-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/japan-it-job-market-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/japan-it-job-market-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/japan-it-job-market-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/japan-it-job-market-2026.html"/>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.tacjob.com/insights/foreign-it-engineers-working-in-japan.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/foreign-it-engineers-working-in-japan.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/foreign-it-engineers-working-in-japan.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/foreign-it-engineers-working-in-japan.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/foreign-it-engineers-working-in-japan.html"/>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.tacjob.com/insights/it-roles-rising-in-the-ai-era.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/it-roles-rising-in-the-ai-era.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/it-roles-rising-in-the-ai-era.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/it-roles-rising-in-the-ai-era.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/it-roles-rising-in-the-ai-era.html"/>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://www.tacjob.com/jobs/fintech-mobile-app-developer-tokyo.html</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/jobs/fintech-mobile-app-developer-tokyo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/jobs/fintech-mobile-app-developer-tokyo.html"/>
@@ -278,6 +246,62 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/jobs/ai-tech-lead-china.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/jobs/ai-tech-lead-china.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/jobs/ai-tech-lead-china.html"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.tacjob.com/insights.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights.html"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.tacjob.com/insights/japan-it-job-market-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/japan-it-job-market-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/japan-it-job-market-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/japan-it-job-market-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/japan-it-job-market-2026.html"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.tacjob.com/insights/singapore-tech-talent-market.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/singapore-tech-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/singapore-tech-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/singapore-tech-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/singapore-tech-talent-market.html"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.tacjob.com/insights/china-it-talent-market.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/china-it-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/china-it-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/china-it-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/china-it-talent-market.html"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.tacjob.com/insights/india-it-talent-market.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/india-it-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/india-it-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/india-it-talent-market.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/india-it-talent-market.html"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.tacjob.com/insights/foreign-it-engineers-working-in-japan.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/foreign-it-engineers-working-in-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/foreign-it-engineers-working-in-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/foreign-it-engineers-working-in-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/foreign-it-engineers-working-in-japan.html"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.tacjob.com/insights/it-roles-rising-in-the-ai-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.tacjob.com/insights/it-roles-rising-in-the-ai-era.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tacjob.com/en/insights/it-roles-rising-in-the-ai-era.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.tacjob.com/zh/insights/it-roles-rising-in-the-ai-era.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tacjob.com/insights/it-roles-rising-in-the-ai-era.html"/>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
