@@ -15,6 +15,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const admin = require('./admin');
 
 /* ---- tiny .env loader (no dependency) ---- */
 (function loadEnv() {
@@ -164,7 +165,11 @@ function serveStatic(req, res) {
 }
 
 const server = http.createServer((req, res) => {
-  if (req.url && req.url.split('?')[0] === '/api/contact') {
+  const urlPath = req.url && req.url.split('?')[0];
+  if (urlPath === '/admin' || (urlPath && urlPath.startsWith('/admin/'))) {
+    return admin.handle(req, res);
+  }
+  if (urlPath === '/api/contact') {
     if (req.method === 'POST') return handleContact(req, res);
     res.writeHead(405); return res.end('Method Not Allowed');
   }
@@ -176,4 +181,5 @@ server.listen(PORT, () => {
   console.log('TAC site + mail API running at http://localhost:' + PORT + '/');
   console.log('  root:', ROOT);
   console.log('  mail:', process.env.SMTP_PASS ? 'configured (SMTP ready)' : 'NOT configured — form falls back to mailto (set SMTP_PASS in .env)');
+  console.log('  admin:', (process.env.ADMIN_USER && process.env.ADMIN_PASS) ? 'enabled at /admin (Basic Auth)' : 'DISABLED — set ADMIN_USER + ADMIN_PASS in .env to enable /admin');
 });

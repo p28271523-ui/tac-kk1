@@ -35,6 +35,21 @@
       "ja": "メインフレーム",
       "en": "Mainframe",
       "zh": "大型机"
+    },
+    "compliance": {
+      "ja": "コンプライアンス・AML",
+      "en": "Compliance & AML",
+      "zh": "合规・反洗钱"
+    },
+    "hr": {
+      "ja": "人事・HRBP",
+      "en": "HR & HRBP",
+      "zh": "人力资源・HRBP"
+    },
+    "audit": {
+      "ja": "内部監査",
+      "en": "Internal Audit",
+      "zh": "内部审计"
     }
   },
   "jobs": [
@@ -125,6 +140,98 @@
       }
     },
     {
+      "id": "fintech-hrbp-tokyo",
+      "status": "open",
+      "category": "hr",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-10",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "HRBP",
+        "Talent Acquisition",
+        "Labour Relations",
+        "Performance Management",
+        "Employee Engagement"
+      ],
+      "flag": "urgent",
+      "salary": {
+        "min": 9000000,
+        "max": 16000000,
+        "currency": "JPY",
+        "unit": "YEAR"
+      },
+      "ja": {
+        "title": "フィンテック — HRBP（人事ビジネスパートナー）",
+        "summary": "デジタルアセット領域の企業で、事業成長を人事面から支える総合型HRBP（ビジネス日本語、採用経験歓迎）。",
+        "responsibilities": [
+          "事業部門のビジネスパートナーとして、組織課題のヒアリングと人事施策の企画・実行",
+          "採用計画の策定と実行、主要ポジションの採用推進（TA経験を活かした主導も歓迎）",
+          "評価制度・報酬制度の運用、従業員エンゲージメント向上施策の企画",
+          "労務管理、就業規則の整備・運用、労働関連法令への対応",
+          "オンボーディング・研修プログラムの設計と実施",
+          "グループ本社人事チームとの連携、レポーティング"
+        ],
+        "requirements": [
+          "ビジネスレベルの日本語",
+          "事業部門と協働する総合型HRBP実務経験（採用・評価・労務等を横断）",
+          "採用（タレントアクイジション）経験がある方優先",
+          "日本の労働法規に関する実務知識",
+          "変化の速い環境でスピード感を持って業務を推進できる方",
+          "金融・デジタルアセット業界での就業経験がある方歓迎"
+        ]
+      },
+      "en": {
+        "title": "FinTech — HR Business Partner (HRBP)",
+        "summary": "Generalist HRBP supporting a digital asset company's business growth across the full HR spectrum, with recruiting experience a plus (business Japanese).",
+        "responsibilities": [
+          "Act as a business partner to functional leaders, identifying organisational needs and designing HR initiatives",
+          "Own workforce planning and hands-on recruiting for key roles (TA experience welcomed and leveraged)",
+          "Run performance and compensation processes and drive employee engagement initiatives",
+          "Manage labour relations, maintain work rules, and ensure compliance with Japanese labour law",
+          "Design and deliver onboarding and training programmes",
+          "Coordinate with, and report to, the group HR team"
+        ],
+        "requirements": [
+          "Business-level Japanese",
+          "Generalist HRBP experience partnering directly with business functions (recruiting, performance, labour relations)",
+          "Talent acquisition / recruiting experience preferred",
+          "Working knowledge of Japanese labour law",
+          "Comfortable operating with speed in a fast-changing environment",
+          "Experience in financial services or digital assets a plus"
+        ]
+      },
+      "zh": {
+        "title": "金融科技 — HRBP（人力资源业务伙伴）",
+        "summary": "为数字资产平台提供综合型HRBP支持，助力业务增长，有招聘经验者优先（日语商务水平）。",
+        "responsibilities": [
+          "作为业务部门的HR伙伴，洞察组织需求并制定、落地人事举措",
+          "负责关键岗位的招聘规划与执行（欢迎发挥TA经验主导招聘）",
+          "运营绩效与薪酬体系，策划提升员工敬业度的举措",
+          "负责劳务管理、完善并执行就业规则，确保符合日本劳动法规",
+          "设计并实施新人入职与培训项目",
+          "与集团总部人事团队协同并汇报"
+        ],
+        "requirements": [
+          "日语商务水平",
+          "具备与业务部门紧密协作的综合型HRBP实务经验（涵盖招聘、绩效、劳务等）",
+          "有招聘（Talent Acquisition）经验者优先",
+          "熟悉日本劳动法规相关实务",
+          "能够在快速变化的环境中高效推进工作",
+          "有金融或数字资产行业从业经验者优先"
+        ]
+      }
+    },
+    {
       "id": "automotive-bridge-engineer-tokyo",
       "status": "open",
       "category": "embedded",
@@ -204,6 +311,98 @@
           "具备C/C++开发能力，了解嵌入式RTOS",
           "有跨团队/跨国协作经验，沟通能力强",
           "有日本企业项目经验者优先"
+        ]
+      }
+    },
+    {
+      "id": "fintech-aml-compliance-manager-tokyo",
+      "status": "open",
+      "category": "compliance",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-10",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "AML/CFT",
+        "KYC/EDD",
+        "FSA Liaison",
+        "Regulatory Reporting",
+        "Digital Assets"
+      ],
+      "flag": "urgent",
+      "salary": {
+        "min": 10000000,
+        "max": 20000000,
+        "currency": "JPY",
+        "unit": "YEAR"
+      },
+      "ja": {
+        "title": "フィンテック — AML（アンチマネーロンダリング）管理担当",
+        "summary": "デジタルアセット領域の企業にて、金融当局対応を含むAML体制の構築・運用を担うコンプライアンス人材（ビジネス日本語）。",
+        "responsibilities": [
+          "AML/CFT（マネーロンダリング・テロ資金供与対策）に関する社内体制の構築・運用・改善",
+          "金融庁（FSA）をはじめとする規制当局への対応、照会対応、報告書作成",
+          "取引モニタリング、顧客デューデリジェンス（KYC/EDD）プロセスの設計と実行",
+          "疑わしい取引の検知・分析・当局への届出対応",
+          "社内規程・マニュアルの整備、従業員向けAML研修の企画・実施",
+          "グループ本社およびグローバルコンプライアンスチームとの連携"
+        ],
+        "requirements": [
+          "ビジネスレベルの日本語（社内外での折衝・文書作成が可能なレベル）",
+          "金融機関（銀行・証券・暗号資産交換業者等）でのAML/コンプライアンス実務経験",
+          "金融庁（FSA）その他規制当局との対応経験がある方歓迎",
+          "AML関連資格（CAMS等）保有者歓迎",
+          "デジタルアセット・暗号資産業界への理解、または強い興味がある方",
+          "高い倫理観と、変化の速い環境で自律的に業務を推進できる方"
+        ]
+      },
+      "en": {
+        "title": "FinTech — AML (Anti-Money Laundering) Manager",
+        "summary": "Compliance professional building and running the AML framework at a digital asset platform, including direct engagement with Japan's financial regulator (business Japanese).",
+        "responsibilities": [
+          "Build, operate and continuously improve the company's AML/CFT framework",
+          "Serve as the point of contact for the Financial Services Agency (FSA) and other regulators, handling inquiries and regulatory reporting",
+          "Design and run transaction monitoring and customer due diligence (KYC/EDD) processes",
+          "Detect and analyse suspicious transactions and manage suspicious activity reporting",
+          "Maintain internal AML policies/manuals and deliver staff AML training",
+          "Coordinate with group headquarters and the global compliance team"
+        ],
+        "requirements": [
+          "Business-level Japanese (able to liaise internally/externally and draft documentation)",
+          "Hands-on AML/compliance experience at a financial institution (bank, securities firm, or crypto asset exchange)",
+          "Experience liaising directly with the FSA or other regulators strongly preferred",
+          "AML-related certification (e.g. CAMS) a plus",
+          "Understanding of, or strong interest in, the digital asset / cryptocurrency industry",
+          "High ethical standards and the ability to work autonomously in a fast-changing environment"
+        ]
+      },
+      "zh": {
+        "title": "金融科技 — AML（反洗钱）管理专家",
+        "summary": "为数字资产平台搭建并运营AML合规体系，需直接对接日本金融厅等监管机构（日语商务水平）。",
+        "responsibilities": [
+          "负责公司AML/CFT（反洗钱・反恐怖融资）体系的搭建、运营与持续优化",
+          "作为日本金融厅（FSA）等监管机构的对接窗口，处理问询与监管报告",
+          "设计并执行交易监控、客户尽职调查（KYC/EDD）流程",
+          "识别、分析可疑交易并处理可疑交易报告",
+          "完善内部合规制度与手册，组织员工AML培训",
+          "与集团总部及全球合规团队保持协同"
+        ],
+        "requirements": [
+          "日语商务水平（能独立完成对内对外沟通及文书撰写）",
+          "具备金融机构（银行・证券・加密货币交易所等）AML/合规实务经验",
+          "有与日本金融厅（FSA）等监管机构直接对接经验者优先",
+          "持有AML相关资格认证（如CAMS）者优先",
+          "对数字资产/加密货币行业有了解或浓厚兴趣",
+          "具备高职业操守，能在快速变化的环境中自主推进工作"
         ]
       }
     },
@@ -381,6 +580,98 @@
       }
     },
     {
+      "id": "gaming-hrbp-tokyo",
+      "status": "open",
+      "category": "hr",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-10",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "HRBP",
+        "Talent Acquisition",
+        "HR Administration",
+        "Bilingual JP/EN",
+        "Global HQ Liaison"
+      ],
+      "flag": "urgent",
+      "salary": {
+        "min": 9000000,
+        "max": 12000000,
+        "currency": "JPY",
+        "unit": "YEAR"
+      },
+      "ja": {
+        "title": "ゲーム業界 — HRBP（人事ビジネスパートナー）",
+        "summary": "ゲーム業界向け決済・コマースプラットフォームを展開する外資系企業で、採用と労務管理の両方を担うHRBP（日英バイリンガル）。",
+        "responsibilities": [
+          "採用計画の立案から選考・オファーまで、一連の採用プロセスをリード",
+          "就業規則・人事諸規程の整備・運用等、人事労務管理全般を担当",
+          "外資系グローバル本社とのやり取り、レポーティング",
+          "従業員からの労務相談対応、社内規程の周知徹底",
+          "オンボーディングプログラムの設計・実施",
+          "各種人事データの管理・分析、経営層への報告"
+        ],
+        "requirements": [
+          "日本語・英語ともにビジネスレベル（グローバル本社との日常コミュニケーションが必須）",
+          "採用（TA）と人事労務管理の両方の実務経験",
+          "外資系企業での就業経験がある方優先",
+          "ゲーム・エンタメ業界への理解、または興味がある方歓迎",
+          "変化への適応力があり、裁量を持って業務を推進できる方",
+          "日本の労働関連法令に関する実務知識"
+        ]
+      },
+      "en": {
+        "title": "Gaming Industry — HR Business Partner (HRBP)",
+        "summary": "HRBP covering both recruiting and HR/labour administration at a foreign-affiliated video game commerce and payments platform (bilingual Japanese/English).",
+        "responsibilities": [
+          "Own the end-to-end recruiting process, from workforce planning through interviews to offer",
+          "Manage HR and labour administration, including work rules and internal HR policies",
+          "Liaise and report directly with global HQ",
+          "Handle employee labour-related queries and ensure internal policies are well understood",
+          "Design and deliver onboarding programmes",
+          "Manage and analyse HR data and report to leadership"
+        ],
+        "requirements": [
+          "Business-level Japanese and English (daily communication with global HQ required)",
+          "Hands-on experience across both talent acquisition and HR/labour administration",
+          "Experience at a foreign-affiliated company preferred",
+          "Interest in, or understanding of, the gaming/entertainment industry a plus",
+          "Adaptable, able to operate with autonomy",
+          "Working knowledge of Japanese labour law"
+        ]
+      },
+      "zh": {
+        "title": "游戏行业 — HRBP（人力资源业务伙伴）",
+        "summary": "为游戏行业支付与商务平台的外资企业同时负责招聘与人事行政管理的HRBP（日英双语流利）。",
+        "responsibilities": [
+          "主导端到端招聘流程，从人力规划到面试、发放offer",
+          "负责人事劳务行政管理，包括就业规则及各项人事制度的完善与执行",
+          "与海外全球总部保持沟通与汇报",
+          "处理员工劳务相关咨询，确保内部制度被充分理解执行",
+          "设计并实施新人入职项目",
+          "管理并分析人事数据，向管理层汇报"
+        ],
+        "requirements": [
+          "日语、英语均达到商务水平（需与全球总部日常沟通）",
+          "同时具备招聘（TA）与人事劳务行政管理的实务经验",
+          "有外资企业工作经验者优先",
+          "对游戏/娱乐行业有了解或兴趣者优先",
+          "适应能力强，能够在有一定自主权的情况下推进工作",
+          "熟悉日本劳动相关法规实务"
+        ]
+      }
+    },
+    {
       "id": "ai-platform-infra-security-sre-tokyo",
       "status": "open",
       "category": "cloud",
@@ -469,6 +760,98 @@
           "熟悉日本网络安全法、个人信息保护法及相关合规要求",
           "有上市公司审计经验或安全认证（CISSP/CEH）者优先",
           "无云原生经验或安全合规概念者请勿投递"
+        ]
+      }
+    },
+    {
+      "id": "manufacturing-internal-audit-yokohama",
+      "status": "open",
+      "category": "audit",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "横浜",
+          "en": "Yokohama",
+          "zh": "横滨"
+        },
+        "region": "Kanagawa",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-10",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "Internal Audit",
+        "Manufacturing",
+        "Internal Controls",
+        "Risk Assessment",
+        "Trilingual JP/EN/CN"
+      ],
+      "flag": "urgent",
+      "salary": {
+        "min": 9000000,
+        "max": 15000000,
+        "currency": "JPY",
+        "unit": "YEAR"
+      },
+      "ja": {
+        "title": "製造業 — 内部監査担当",
+        "summary": "大手電池メーカーにて、単独で監査を完遂できる内部監査担当（ビジネス日本語必須、英語読み書き必須、中国語対応できる方歓迎）。",
+        "responsibilities": [
+          "製造拠点・関連部門を対象とした内部監査計画の立案と実行",
+          "業務プロセス、内部統制の有効性評価と改善提案",
+          "監査調書・報告書の作成、経営層への報告",
+          "是正措置のフォローアップと実施状況のモニタリング",
+          "海外グループ会社との監査関連の連携・報告",
+          "製造業特有のリスク（品質・サプライチェーン等）を踏まえた監査アプローチの構築"
+        ],
+        "requirements": [
+          "ビジネスレベルの日本語（必須）",
+          "英語での読み書きができること（監査資料・報告書の読解含む）",
+          "製造業における内部監査経験がある方優先",
+          "監査業務を独力で完遂できる経験・能力",
+          "中国語での意思疎通が可能な方歓迎（グループ本社との連携で活用）",
+          "内部監査士・公認会計士等の資格保有者歓迎"
+        ]
+      },
+      "en": {
+        "title": "Manufacturing — Internal Auditor",
+        "summary": "Internal auditor able to run audits independently at a major EV battery manufacturer (business Japanese required, English reading/writing required, Chinese a plus).",
+        "responsibilities": [
+          "Plan and execute internal audits covering manufacturing sites and related functions",
+          "Assess business processes and internal controls, and propose improvements",
+          "Prepare audit working papers and reports, and report to management",
+          "Follow up on corrective actions and monitor implementation",
+          "Coordinate and report on audit matters with overseas group entities",
+          "Build audit approaches that reflect manufacturing-specific risks (quality, supply chain, etc.)"
+        ],
+        "requirements": [
+          "Business-level Japanese (required)",
+          "Able to read and write English (including audit documentation and reports)",
+          "Internal audit experience in a manufacturing environment preferred",
+          "Able to independently plan and complete audit engagements",
+          "Conversational Chinese a plus (used when liaising with group HQ)",
+          "Internal audit or accounting qualifications (e.g. CIA, CPA) welcomed"
+        ]
+      },
+      "zh": {
+        "title": "制造业 — 内部审计",
+        "summary": "为动力电池制造集团提供能独立完成审计的内部审计人才（日语商务水平必须，英文需读写，中文能沟通者优先）。",
+        "responsibilities": [
+          "制定并执行覆盖制造基地及相关部门的内部审计计划",
+          "评估业务流程与内部控制的有效性，提出改进建议",
+          "编制审计工作底稿及报告，向管理层汇报",
+          "跟踪整改措施的落实情况并持续监控",
+          "与海外集团公司在审计事项上保持协同与汇报",
+          "结合制造业特有风险（质量、供应链等）构建审计方法论"
+        ],
+        "requirements": [
+          "日语商务水平（必须）",
+          "具备英文读写能力（含审计资料及报告的阅读理解）",
+          "有制造业内部审计经验者优先",
+          "能够独立完成审计工作全流程",
+          "具备中文沟通能力者优先（用于与集团总部协同）",
+          "持有内部审计师、注册会计师等相关资格者优先"
         ]
       }
     },
@@ -638,6 +1021,97 @@
           "熟悉日本会计准则或供应链流程者优先",
           "有日本企业SAP项目经验或SAP认证者优先",
           "具备良好的跨部门沟通与项目管理能力"
+        ]
+      }
+    },
+    {
+      "id": "fintech-internal-audit-tokyo",
+      "status": "open",
+      "category": "audit",
+      "employmentType": "FULL_TIME",
+      "location": {
+        "city": {
+          "ja": "東京",
+          "en": "Tokyo",
+          "zh": "东京"
+        },
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "remote": "no",
+      "datePosted": "2026-07-10",
+      "validThrough": "2027-01-31",
+      "skills": [
+        "Internal Audit",
+        "Internal Controls",
+        "Risk Assessment",
+        "Payments/FinTech"
+      ],
+      "flag": "urgent",
+      "salary": {
+        "min": 8000000,
+        "max": 12000000,
+        "currency": "JPY",
+        "unit": "YEAR"
+      },
+      "ja": {
+        "title": "決済・金融サービス — 内部監査担当",
+        "summary": "決済・金融サービスを手がける企業にて、企業内部監査を担う人材（ビジネス日本語）。",
+        "responsibilities": [
+          "年間監査計画の立案と実行",
+          "業務プロセス・内部統制の評価、リスク分析",
+          "監査報告書の作成と経営層への報告",
+          "是正措置の提案とフォローアップ",
+          "各部門と連携した監査対応、資料収集",
+          "内部監査関連規程の整備・改善"
+        ],
+        "requirements": [
+          "ビジネスレベルの日本語",
+          "事業会社での内部監査実務経験",
+          "監査調書作成、報告書作成の実務経験",
+          "金融・決済関連事業への理解、または興味がある方歓迎",
+          "誠実に業務を遂行できる高い倫理観",
+          "内部監査士等の資格保有者歓迎"
+        ]
+      },
+      "en": {
+        "title": "Payments & FinTech — Internal Auditor",
+        "summary": "Internal auditor role at a payments/financial services company (business Japanese).",
+        "responsibilities": [
+          "Plan and execute the annual internal audit programme",
+          "Assess business processes and internal controls, and analyse risk",
+          "Prepare audit reports and report findings to management",
+          "Propose corrective actions and follow up on implementation",
+          "Coordinate with departments across the business to gather audit evidence",
+          "Maintain and improve internal audit policies and procedures"
+        ],
+        "requirements": [
+          "Business-level Japanese",
+          "Internal audit experience at an operating company",
+          "Practical experience preparing audit working papers and reports",
+          "Understanding of, or interest in, the payments/financial services business a plus",
+          "High ethical standards and integrity",
+          "Internal audit qualifications (e.g. CIA) welcomed"
+        ]
+      },
+      "zh": {
+        "title": "支付金融科技 — 内部审计",
+        "summary": "为支付/金融服务公司提供企业内部审计人才（日语商务水平）。",
+        "responsibilities": [
+          "制定并执行年度审计计划",
+          "评估业务流程与内部控制，进行风险分析",
+          "编制审计报告并向管理层汇报",
+          "提出整改建议并跟踪落实情况",
+          "与各部门协同完成审计取证工作",
+          "完善并优化内部审计相关制度"
+        ],
+        "requirements": [
+          "日语商务水平",
+          "具备企业内部审计实务经验",
+          "有审计工作底稿及报告撰写实务经验",
+          "对支付/金融相关业务有了解或兴趣者优先",
+          "具备高职业操守与诚信度",
+          "持有内部审计师等相关资格者优先"
         ]
       }
     },
