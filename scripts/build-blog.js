@@ -36,7 +36,7 @@ const T = {
     fserv: 'サービス', fserv1: '人材紹介・ヘッドハンティング', fserv2: 'エグゼクティブサーチ', fserv3: '人材派遣（労働者派遣）', fserv4: '求人情報',
     fcompany: '会社案内', fc1: '会社概要', fc2: 'メンバー紹介', fc3: 'お問い合わせ', fc4: '個人情報保護方針', fc5: '個人情報のお取扱いについて',
     fcontactH: 'お問い合わせ', faddr: '〒121-0064<br>東京都足立区保木間 1-4-17', ftel: 'TEL', fhours: '受付時間 9:00–18:00', femail: 'Email',
-    lic1: '労働者派遣事業許可番号', lic2: '有料職業紹介事業許可番号', tag: '取得',
+    lic1: '労働者派遣事業許可番号', lic2: '有料職業紹介事業許可番号',
     rights: 'Tech Alliance株式会社（TAC TOKYO）. All rights reserved.', fp1: '個人情報保護方針', fp2: '個人情報のお取扱い', fp3: 'お問い合わせ'
   },
   en: {
@@ -49,7 +49,7 @@ const T = {
     fserv: 'Services', fserv1: 'Permanent Hiring & Head Hunting', fserv2: 'Executive Research', fserv3: 'Contract Staffing (Dispatch)', fserv4: 'Careers',
     fcompany: 'Company', fc1: 'About Us', fc2: 'Our Team', fc3: 'Contact', fc4: 'Privacy Policy', fc5: 'Handling of Personal Information',
     fcontactH: 'Contact', faddr: '1-4-17 Hokima, Adachi-ku,<br>Tokyo 121-0064, Japan', ftel: 'TEL', fhours: 'Mon–Fri 9:00–18:00', femail: 'Email',
-    lic1: 'Worker Dispatch License', lic2: 'Employment Placement License', tag: 'NEW',
+    lic1: 'Worker Dispatch License', lic2: 'Employment Placement License',
     rights: 'Tech Alliance Co., Ltd. (TAC TOKYO). All rights reserved.', fp1: 'Privacy Policy', fp2: 'Personal Information', fp3: 'Contact'
   },
   zh: {
@@ -62,7 +62,7 @@ const T = {
     fserv: '服务', fserv1: '人才推荐・猎头', fserv2: '高管猎聘', fserv3: '劳务派遣', fserv4: '招聘信息',
     fcompany: '公司', fc1: '关于我们', fc2: '团队介绍', fc3: '联系我们', fc4: '隐私政策', fc5: '个人信息处理说明',
     fcontactH: '联系我们', faddr: '〒121-0064<br>日本东京都足立区保木间 1-4-17', ftel: '电话', fhours: '工作日 9:00–18:00', femail: '邮箱',
-    lic1: '日本劳务派遣事业许可号', lic2: '收费职业介绍事业许可号', tag: '已取得',
+    lic1: '日本劳务派遣事业许可号', lic2: '收费职业介绍事业许可号',
     rights: 'Tech Alliance 株式会社（TAC TOKYO）. 保留所有权利。', fp1: '隐私政策', fp2: '个人信息处理', fp3: '联系我们'
   }
 };
@@ -167,7 +167,7 @@ function footer(lang, navBase) {
         <p>${t.femail}：<a href="mailto:info@tacjob.com" class="em">info@tacjob.com</a></p></div>
     </div>
     <div class="footer-licenses">
-      <span class="footer-lic">${t.lic1}：<strong>派13-318670</strong><span class="tag">${t.tag}</span></span>
+      <span class="footer-lic">${t.lic1}：<strong>派13-318670</strong></span>
       <span class="footer-lic">${t.lic2}：<strong>13-ユ-317654</strong></span>
     </div>
     <div class="footer-bottom">
@@ -355,14 +355,17 @@ if (fs.existsSync(smPath)) {
   sm = sm.replace(/\s*<url>(?:(?!<\/url>)[\s\S])*?<loc>[^<]*\/insights[\s\S]*?<\/url>/g, '');
   const rows = [];
   const push = (jaPath) => {
-    rows.push('  <url>');
-    rows.push(`    <loc>${BASE}${jaPath}</loc>`);
-    rows.push(`    <xhtml:link rel="alternate" hreflang="ja" href="${BASE}${jaPath}"/>`);
-    rows.push(`    <xhtml:link rel="alternate" hreflang="en" href="${BASE}en/${jaPath}"/>`);
-    rows.push(`    <xhtml:link rel="alternate" hreflang="zh-Hans" href="${BASE}zh/${jaPath}"/>`);
-    rows.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${jaPath}"/>`);
-    rows.push('    <changefreq>weekly</changefreq>');
-    rows.push('  </url>');
+    const locs = { ja: `${BASE}${jaPath}`, en: `${BASE}en/${jaPath}`, zh: `${BASE}zh/${jaPath}` };
+    for (const lang of ['ja', 'en', 'zh']) {
+      rows.push('  <url>');
+      rows.push(`    <loc>${locs[lang]}</loc>`);
+      rows.push(`    <xhtml:link rel="alternate" hreflang="ja" href="${locs.ja}"/>`);
+      rows.push(`    <xhtml:link rel="alternate" hreflang="en" href="${locs.en}"/>`);
+      rows.push(`    <xhtml:link rel="alternate" hreflang="zh-Hans" href="${locs.zh}"/>`);
+      rows.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${locs.ja}"/>`);
+      rows.push('    <changefreq>weekly</changefreq>');
+      rows.push('  </url>');
+    }
   };
   push('insights.html');
   for (const post of posts) push('insights/' + post.id + '.html');

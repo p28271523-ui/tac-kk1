@@ -566,6 +566,8 @@ img.avatar{ object-fit:cover; background:var(--bg-tint); box-shadow:inset 0 0 0 
 .office__flag.cn{ background:#b5432f; }
 .office__flag.hk{ background:#0f766e; }
 .office__flag.sg{ background:var(--brand); }
+.office__flag.kr{ background:#5b4b9e; }
+.office__flag.tw{ background:#2f8f4e; }
 .office__addr{ font-size:.88rem; color:var(--body); margin-top:6px; }
 .office__en{ font-size:.78rem; color:var(--muted); font-family:var(--font-en); }
 
