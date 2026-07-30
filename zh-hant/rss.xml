@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Tech Alliance Consultancy — 行業洞察</title>
+  <link>https://www.tacjob.com/zh-hant/insights.html</link>
+  <atom:link href="https://www.tacjob.com/zh-hant/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>分享日本 IT 轉職・招聘市場、技術趨勢與職業建議。</description>
+  <language>zh-hk</language>
+  <item>
+    <title>2026 年日本 IT 轉職市場：工程師需求、年薪與未來三年</title>
+    <link>https://www.tacjob.com/zh-hant/insights/japan-it-job-market-2026.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh-hant/insights/japan-it-job-market-2026.html</guid>
+    <category>市場動態</category>
+    <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
+    <description>回顧 2023 年以來的變化，梳理 2026 年日本 IT 工程師市場的需求與年薪趨勢，以及轉職時的加分項。</description>
+  </item>
+  <item>
+    <title>讀懂新加坡科技人才市場：在亞洲樞紐招聘與求職</title>
+    <link>https://www.tacjob.com/zh-hant/insights/singapore-tech-talent-market.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh-hant/insights/singapore-tech-talent-market.html</guid>
+    <category>市場動態</category>
+    <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
+    <description>新加坡是跨國企業與創業公司匯聚的亞洲科技樞紐。我們以 2013 年在此創立的視角，解讀市場特徵、工作準證與招聘要點。</description>
+  </item>
+  <item>
+    <title>透視中國 IT 人才市場：深厚的工程師儲備與跨境用人</title>
+    <link>https://www.tacjob.com/zh-hant/insights/china-it-talent-market.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh-hant/insights/china-it-talent-market.html</guid>
+    <category>市場動態</category>
+    <pubDate>Tue, 07 Jul 2026 00:00:00 GMT</pubDate>
+    <description>上海、北京、深圳等地擁有龐大的工程師羣體。我們以在華設點的視角，解讀 AI 的快速普及、離岸／遠程用人，以及連接日本市場的橋樑人才。</description>
+  </item>
+  <item>
+    <title>印度 IT 人才市場：全球最大工程師供給，如何善用</title>
+    <link>https://www.tacjob.com/zh-hant/insights/india-it-talent-market.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh-hant/insights/india-it-talent-market.html</guid>
+    <category>市場動態</category>
+    <pubDate>Sat, 27 Jun 2026 00:00:00 GMT</pubDate>
+    <description>印度擁有全球最大規模之一的工程師羣體。我們解讀 GCC（全球能力中心）的興起、離岸用人，以及與日本及全球項目協作的要點。</description>
+  </item>
+  <item>
+    <title>外國籍 IT 工程師如何在日本工作：簽證、語言、年薪與職業路徑</title>
+    <link>https://www.tacjob.com/zh-hant/insights/foreign-it-engineers-working-in-japan.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh-hant/insights/foreign-it-engineers-working-in-japan.html</guid>
+    <category>職業發展</category>
+    <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+    <description>從工作簽證、日語要求，到年薪參考與職業發展路徑——想在日本工作的 IT 工程師最先需要了解的基礎。</description>
+  </item>
+  <item>
+    <title>AI 時代身價上漲的 IT 職種，以及現在該練的技能</title>
+    <link>https://www.tacjob.com/zh-hant/insights/it-roles-rising-in-the-ai-era.html</link>
+    <guid isPermaLink="true">https://www.tacjob.com/zh-hant/insights/it-roles-rising-in-the-ai-era.html</guid>
+    <category>技術趨勢</category>
+    <pubDate>Thu, 21 May 2026 00:00:00 GMT</pubDate>
+    <description>結合真實招聘趨勢，梳理生成式 AI 普及下需求上升的職種，以及工程師現在應打磨的技能。</description>
+  </item>
+</channel>
+</rss>

@@ -30,7 +30,9 @@
       });
     });
     window.addEventListener('resize', () => {
-      if (window.innerWidth > 1080 && nav.classList.contains('open')) {
+      /* Must match the hamburger breakpoint in css/style.css (max-width:1280px),
+         otherwise resizing inside hamburger range force-closes an open menu. */
+      if (window.innerWidth > 1280 && nav.classList.contains('open')) {
         nav.classList.remove('open');
         toggle.setAttribute('aria-expanded', 'false');
         document.body.style.overflow = '';
@@ -110,9 +112,9 @@
   /* ---- Contact form ----
      Posts the message as JSON to the backend endpoint (data-endpoint, default
      /api/contact — see server/index.js). The backend sends the email to
-     info@tacjob.com and Cc terence.w@tacjob.com. If the backend is not
-     reachable (e.g. static-only hosting) or the endpoint is a placeholder, it
-     gracefully falls back to opening the visitor's mail app (mailto:).       */
+     info@tacjob.com, Cc jane.z@tacjob.com and terence.w@tacjob.com. If the
+     backend is not reachable (e.g. static-only hosting) or the endpoint is a
+     placeholder, it gracefully falls back to opening the visitor's mail app (mailto:). */
   const form = document.querySelector('#contact-form');
   if (form) {
     const msg = form.querySelector('.form__msg');
@@ -140,6 +142,13 @@
         mailtoOpen: '已打开您的邮件客户端。若未打开，请直接联系 info@tacjob.com。',
         labels: { name: '姓名', company: '公司', email: '邮箱', tel: '电话', subject: '主题' },
         subjectPrefix: '【网站咨询】', fallbackSubject: '咨询'
+      },
+      hant: {
+        sending: '提交中…',
+        ok: '提交成功，感謝您的諮詢。我們會盡快與您聯絡。',
+        mailtoOpen: '已開啟您的郵件用戶端。若未開啟，請直接聯絡 info@tacjob.com。',
+        labels: { name: '姓名', company: '公司', email: '電郵', tel: '電話', subject: '主題' },
+        subjectPrefix: '【網站諮詢】', fallbackSubject: '諮詢'
       }
     };
     const t = STR[lang] || STR.ja;
@@ -171,7 +180,7 @@
         t.labels.subject + '：' + d.subject + '\n' +
         '------------------------------\n' + d.message + '\n';
       window.location.href =
-        'mailto:info@tacjob.com?cc=terence.w@tacjob.com' +
+        'mailto:info@tacjob.com?cc=jane.z@tacjob.com,terence.w@tacjob.com' +
         '&subject=' + encodeURIComponent(t.subjectPrefix + d.subject) +
         '&body=' + encodeURIComponent(body);
     };

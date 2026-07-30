@@ -59,9 +59,13 @@ function readBody(req, cb) {
   req.on('end', () => { if (!tooBig) cb(querystring.parse(raw)); });
 }
 
+/* Always run the full pipeline, whatever the caller asks for: Traditional
+   Chinese under /zh-hant/ is derived from the Simplified pages, so running only
+   build-jobs.js or build-blog.js would leave zh-Hant stale after an edit.
+   The `script` argument is kept for call-site readability. */
 function runBuild(script) {
   try {
-    execFileSync(process.execPath, [path.join(ROOT, 'scripts', script)], { cwd: ROOT, stdio: 'pipe' });
+    execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'build-all.js')], { cwd: ROOT, stdio: 'pipe' });
     return { ok: true };
   } catch (e) {
     return { ok: false, error: (e.stderr && e.stderr.toString()) || e.message };
@@ -294,6 +298,12 @@ function renderPostForm(categories) {
 
 /* ---------- route handler ---------- */
 function handle(req, res) {
+  /* No credentials configured = panel is off. Answer 404 rather than a Basic-Auth
+     challenge, so a disabled panel doesn't advertise that /admin exists at all. */
+  if (!process.env.ADMIN_USER || !process.env.ADMIN_PASS) {
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+    return res.end('<h1>404 Not Found</h1>');
+  }
   if (!requireAuth(req, res)) return;
 
   const url = (req.url || '/').split('?')[0];

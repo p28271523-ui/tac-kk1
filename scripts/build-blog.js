@@ -8,6 +8,7 @@
    Run:  node scripts/build-blog.js   (no dependencies)
    ===================================================================== */
 'use strict';
+const ASSET_VER = process.env.ASSET_VER || '20260730d';  // cache-buster: Cloudflare caches js/css 30d immutable
 const fs = require('fs');
 const path = require('path');
 
@@ -20,10 +21,24 @@ const posts = data.posts
   .filter((p) => p.status === 'published')
   .sort((a, b) => (a.date < b.date ? 1 : -1));
 
-const LANGS = ['ja', 'en', 'zh'];
-const HTMLLANG = { ja: 'ja', en: 'en', zh: 'zh-Hans' };
-const OGLOCALE = { ja: 'ja_JP', en: 'en_US', zh: 'zh_CN' };
-const RSSLINK = { ja: 'rss.xml', en: 'en/rss.xml', zh: 'zh/rss.xml' };
+const LANGS = ['ja', 'en', 'zh', 'hant'];
+/* Directory each language lives in, relative to the site root. */
+const DIR = { ja: '', en: 'en/', zh: 'zh/', hant: 'zh-hant/' };
+const HTMLLANG = { ja: 'ja', en: 'en', zh: 'zh-Hans', hant: 'zh-Hant' };
+const OGLOCALE = { ja: 'ja_JP', en: 'en_US', zh: 'zh_CN', hant: 'zh_HK' };
+const RSSLINK = { ja: 'rss.xml', en: 'en/rss.xml', zh: 'zh/rss.xml', hant: 'zh-hant/rss.xml' };
+const RSSLANG = { ja: 'ja', en: 'en', zh: 'zh-cn', hant: 'zh-hk' };
+
+/* Traditional Chinese is DERIVED from the Simplified copy at build time (opencc,
+   HK wording) so data/posts.json stays single-source. */
+const { Converter } = require('opencc-js');
+const toHant = Converter({ from: 'cn', to: 'hk' });
+function hantOf(v) {
+  if (typeof v === 'string') return toHant(v);
+  if (Array.isArray(v)) return v.map(hantOf);
+  if (v && typeof v === 'object') { const o = {}; for (const k of Object.keys(v)) o[k] = hantOf(v[k]); return o; }
+  return v;
+}
 
 const T = {
   ja: {
@@ -67,6 +82,10 @@ const T = {
   }
 };
 
+for (const k of Object.keys(cats)) if (cats[k] && cats[k].hant === undefined) cats[k].hant = toHant(cats[k].zh);
+T.hant = hantOf(T.zh);
+for (const p of posts) p.hant = hantOf(p.zh);
+
 const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const attr = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 function fmtDate(iso, lang) {
@@ -105,7 +124,7 @@ function postCard(post, lang) {
           <div class="post-card__meta"><span class="post-cat">${esc(cats[post.category][lang])}</span><span>${esc(fmtDate(post.date, lang))} · ${readMins(post, lang)} ${esc(T[lang].read)}</span></div>
           <h3 class="post-card__title">${esc(p.title)}</h3>
           <p class="post-card__excerpt">${esc(p.excerpt)}</p>
-          <span class="post-card__more">${lang === 'en' ? 'Read more' : lang === 'zh' ? '阅读全文' : '続きを読む'} ${ARROW}</span>
+          <span class="post-card__more">${lang === 'en' ? 'Read more' : lang === 'ja' ? '続きを読む' : lang === 'hant' ? '閱讀全文' : '阅读全文'} ${ARROW}</span>
         </div>
       </a>`;
 }
@@ -133,7 +152,8 @@ function header(lang, assetBase, navBase, ls) {
       <div class="lang-switch" aria-label="Language">
         <a href="${ls.ja}" ${lang === 'ja' ? 'class="active" ' : ''}hreflang="ja" lang="ja">JA</a>
         <a href="${ls.en}" ${lang === 'en' ? 'class="active" ' : ''}hreflang="en" lang="en">EN</a>
-        <a href="${ls.zh}" ${lang === 'zh' ? 'class="active" ' : ''}hreflang="zh-Hans" lang="zh-Hans">中文</a>
+        <a href="${ls.zh}" ${lang === 'zh' ? 'class="active" ' : ''}hreflang="zh-Hans" lang="zh-Hans">简体</a>
+        <a href="${ls.hant}" ${lang === 'hant' ? 'class="active" ' : ''}hreflang="zh-Hant" lang="zh-Hant">繁體</a>
       </div>
       <button class="nav-toggle" aria-label="${attr(t.menu)}" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
@@ -191,6 +211,7 @@ function pageShell({ lang, assetBase, canonical, title, desc, ls, bodyMain, json
 <link rel="alternate" hreflang="ja" href="${ls.abs.ja}">
 <link rel="alternate" hreflang="en" href="${ls.abs.en}">
 <link rel="alternate" hreflang="zh-Hans" href="${ls.abs.zh}">
+<link rel="alternate" hreflang="zh-Hant" href="${ls.abs.hant}">
 <link rel="alternate" hreflang="x-default" href="${ls.abs.ja}">
 ${rssHref ? `<link rel="alternate" type="application/rss+xml" title="TAC Insights" href="${rssHref}">\n` : ''}<meta property="og:type" content="${jsonld && jsonld.includes('BlogPosting') ? 'article' : 'website'}">
 <meta property="og:site_name" content="Tech Alliance Consultancy">
@@ -202,7 +223,7 @@ ${rssHref ? `<link rel="alternate" type="application/rss+xml" title="TAC Insight
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${attr(title)}">
 <meta name="twitter:image" content="${OG}">
-<link rel="stylesheet" href="${assetBase}css/style.css">
+<link rel="stylesheet" href="${assetBase}css/style.css?v=${ASSET_VER}">
 ${jsonld ? `<script type="application/ld+json">\n${jsonld}\n</script>\n` : ''}</head>
 <body>
 
@@ -214,7 +235,8 @@ ${bodyMain}
 
 ${footer(lang, ls.nav)}
 
-<script src="${assetBase}js/main.js"></script>
+<script src="${assetBase}js/main.js?v=${ASSET_VER}"></script>
+<script src="${assetBase}js/chatbot.js?v=${ASSET_VER}" defer></script>
 </body>
 </html>
 `;
@@ -226,15 +248,14 @@ function listingPage(lang) {
   const assetBase = lang === 'ja' ? '' : '../';
   const navBase = '';
   const b = 'insights.html';
-  const ls = {
-    nav: navBase, abs: { ja: BASE + 'insights.html', en: BASE + 'en/insights.html', zh: BASE + 'zh/insights.html' },
-    sw: lang === 'ja'
-      ? { ja: b, en: 'en/insights.html', zh: 'zh/insights.html' }
-      : lang === 'en'
-        ? { ja: '../insights.html', en: b, zh: '../zh/insights.html' }
-        : { ja: '../insights.html', en: '../en/insights.html', zh: b }
-  };
-  const canonical = lang === 'ja' ? BASE + 'insights.html' : BASE + lang + '/insights.html';
+  const up = lang === 'ja' ? '' : '../';
+  const abs = {}; const sw = {};
+  for (const L of LANGS) {
+    abs[L] = `${BASE}${DIR[L]}insights.html`;
+    sw[L] = (L === lang) ? b : `${up}${DIR[L]}insights.html`;
+  }
+  const ls = { nav: navBase, abs, sw };
+  const canonical = BASE + DIR[lang] + 'insights.html';
   const cards = posts.map((p) => postCard(p, lang)).join('\n      ');
   const main = `<section class="page-hero">
   <div class="container page-hero__inner">
@@ -259,15 +280,14 @@ function articlePage(post, lang) {
   const t = T[lang]; const p = post[lang];
   const assetBase = lang === 'ja' ? '../' : '../../';
   const navBase = '../';
-  const canonical = BASE + (lang === 'ja' ? '' : lang + '/') + 'insights/' + post.id + '.html';
-  const ls = {
-    nav: navBase, abs: { ja: BASE + 'insights/' + post.id + '.html', en: BASE + 'en/insights/' + post.id + '.html', zh: BASE + 'zh/insights/' + post.id + '.html' },
-    sw: lang === 'ja'
-      ? { ja: `${post.id}.html`, en: `../en/insights/${post.id}.html`, zh: `../zh/insights/${post.id}.html` }
-      : lang === 'en'
-        ? { ja: `../../insights/${post.id}.html`, en: `${post.id}.html`, zh: `../../zh/insights/${post.id}.html` }
-        : { ja: `../../insights/${post.id}.html`, en: `../../en/insights/${post.id}.html`, zh: `${post.id}.html` }
-  };
+  const canonical = BASE + DIR[lang] + 'insights/' + post.id + '.html';
+  const up = lang === 'ja' ? '../' : '../../';
+  const abs = {}; const sw = {};
+  for (const L of LANGS) {
+    abs[L] = `${BASE}${DIR[L]}insights/${post.id}.html`;
+    sw[L] = (L === lang) ? `${post.id}.html` : `${up}${DIR[L]}insights/${post.id}.html`;
+  }
+  const ls = { nav: navBase, abs, sw };
   const jsonld = JSON.stringify({
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     headline: p.title, description: p.excerpt, datePublished: post.date, dateModified: post.date,
@@ -310,10 +330,10 @@ function articlePage(post, lang) {
 /* ---- RSS per language ---- */
 function rss(lang) {
   const t = T[lang];
-  const self = BASE + (lang === 'ja' ? '' : lang + '/') + 'rss.xml';
+  const self = BASE + DIR[lang] + 'rss.xml';
   const items = posts.map((post) => {
     const p = post[lang];
-    const url = BASE + (lang === 'ja' ? '' : lang + '/') + 'insights/' + post.id + '.html';
+    const url = BASE + DIR[lang] + 'insights/' + post.id + '.html';
     const pub = new Date(post.date + 'T09:00:00+09:00').toUTCString();
     return `  <item>
     <title>${esc(p.title)}</title>
@@ -328,10 +348,10 @@ function rss(lang) {
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Tech Alliance Consultancy — ${esc(t.heroTitle)}</title>
-  <link>${BASE + (lang === 'ja' ? '' : lang + '/') + 'insights.html'}</link>
+  <link>${BASE + DIR[lang] + 'insights.html'}</link>
   <atom:link href="${self}" rel="self" type="application/rss+xml"/>
   <description>${esc(t.heroLead)}</description>
-  <language>${lang === 'ja' ? 'ja' : lang === 'en' ? 'en' : 'zh-cn'}</language>
+  <language>${RSSLANG[lang]}</language>
 ${items}
 </channel>
 </rss>
@@ -340,37 +360,15 @@ ${items}
 
 /* ---- write files ---- */
 for (const lang of LANGS) {
-  const listDir = lang === 'ja' ? '' : lang;
+  const listDir = DIR[lang];
+  fs.mkdirSync(path.join(ROOT, listDir), { recursive: true });
   fs.writeFileSync(path.join(ROOT, listDir, 'insights.html'), listingPage(lang));
-  const artDir = path.join(ROOT, lang === 'ja' ? 'insights' : `${lang}/insights`);
+  const artDir = path.join(ROOT, DIR[lang] + 'insights');
   fs.mkdirSync(artDir, { recursive: true });
   for (const post of posts) fs.writeFileSync(path.join(artDir, post.id + '.html'), articlePage(post, lang));
   fs.writeFileSync(path.join(ROOT, listDir, 'rss.xml'), rss(lang));
 }
 
-/* ---- sitemap: refresh insights entries ---- */
-const smPath = path.join(ROOT, 'sitemap.xml');
-if (fs.existsSync(smPath)) {
-  let sm = fs.readFileSync(smPath, 'utf8');
-  sm = sm.replace(/\s*<url>(?:(?!<\/url>)[\s\S])*?<loc>[^<]*\/insights[\s\S]*?<\/url>/g, '');
-  const rows = [];
-  const push = (jaPath) => {
-    const locs = { ja: `${BASE}${jaPath}`, en: `${BASE}en/${jaPath}`, zh: `${BASE}zh/${jaPath}` };
-    for (const lang of ['ja', 'en', 'zh']) {
-      rows.push('  <url>');
-      rows.push(`    <loc>${locs[lang]}</loc>`);
-      rows.push(`    <xhtml:link rel="alternate" hreflang="ja" href="${locs.ja}"/>`);
-      rows.push(`    <xhtml:link rel="alternate" hreflang="en" href="${locs.en}"/>`);
-      rows.push(`    <xhtml:link rel="alternate" hreflang="zh-Hans" href="${locs.zh}"/>`);
-      rows.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${locs.ja}"/>`);
-      rows.push('    <changefreq>weekly</changefreq>');
-      rows.push('  </url>');
-    }
-  };
-  push('insights.html');
-  for (const post of posts) push('insights/' + post.id + '.html');
-  sm = sm.replace('</urlset>', rows.join('\n') + '\n</urlset>');
-  fs.writeFileSync(smPath, sm);
-}
+/* Sitemap is generated separately by scripts/build-sitemap.js. */
 
-console.log(`Insights build complete: ${posts.length} post(s), ${posts.length * 3} article pages + 3 listings + 3 RSS feeds.`);
+console.log(`Insights build complete: ${posts.length} post(s), ${posts.length * LANGS.length} article pages + ${LANGS.length} listings + ${LANGS.length} RSS feeds (${LANGS.join('/')}).`);

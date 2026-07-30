@@ -8,6 +8,7 @@
    Run:  node scripts/build-jobs.js   (no dependencies)
    ===================================================================== */
 'use strict';
+const ASSET_VER = process.env.ASSET_VER || '20260730d';  // cache-buster: Cloudflare caches js/css 30d immutable
 const fs = require('fs');
 const path = require('path');
 
@@ -18,9 +19,31 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'jobs.json'), 'u
 const cats = data.categories;
 const jobs = data.jobs.filter((j) => j.status === 'open');
 
-const LANGS = ['ja', 'en', 'zh'];
-const HTMLLANG = { ja: 'ja', en: 'en', zh: 'zh-Hans' };
-const OGLOCALE = { ja: 'ja_JP', en: 'en_US', zh: 'zh_CN' };
+const LANGS = ['ja', 'en', 'zh', 'hant'];
+/* Directory each language lives in, relative to the site root. */
+const DIR = { ja: '', en: 'en/', zh: 'zh/', hant: 'zh-hant/' };
+const HTMLLANG = { ja: 'ja', en: 'en', zh: 'zh-Hans', hant: 'zh-Hant' };
+const OGLOCALE = { ja: 'ja_JP', en: 'en_US', zh: 'zh_CN', hant: 'zh_HK' };
+
+/* Traditional Chinese is DERIVED from the Simplified copy at build time (opencc,
+   HK wording), so data/jobs.json and the UI dictionary stay single-source — the
+   /admin panel only ever needs zh input. */
+const { Converter } = require('opencc-js');
+const toHant = Converter({ from: 'cn', to: 'hk' });
+function hantOf(v) {
+  if (typeof v === 'string') return toHant(v);
+  if (Array.isArray(v)) return v.map(hantOf);
+  if (v && typeof v === 'object') { const o = {}; for (const k of Object.keys(v)) o[k] = hantOf(v[k]); return o; }
+  return v;
+}
+/* {key:{ja,en,zh,…}} -> fill in .hant from .zh, leaving other fields alone */
+function addHant(dict) {
+  for (const k of Object.keys(dict)) {
+    const e = dict[k];
+    if (e && typeof e === 'object' && typeof e.zh === 'string' && e.hant === undefined) e.hant = toHant(e.zh);
+  }
+  return dict;
+}
 
 const EMP = {
   FULL_TIME: { ja: '正社員', en: 'Full-time', zh: '全职' },
@@ -34,6 +57,7 @@ const REMOTE = {
   full: { ja: 'フルリモート', en: 'Remote', zh: '全远程' }
 };
 const NEG = { ja: '応相談', en: 'Negotiable', zh: '面议' };
+NEG.hant = toHant(NEG.zh);
 const FLAG = {
   top:    { ja: '最優先', en: 'Top Priority', zh: '最高优先', cls: 'top' },
   urgent: { ja: '緊急',   en: 'Urgent',       zh: '紧急',     cls: 'urgent' },
@@ -90,6 +114,10 @@ const T = {
   }
 };
 
+addHant(cats); addHant(EMP); addHant(REMOTE); addHant(FLAG);
+T.hant = hantOf(T.zh);
+for (const j of jobs) { j.hant = hantOf(j.zh); j.location.city.hant = toHant(j.location.city.zh); }
+
 const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const attr = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
@@ -100,11 +128,15 @@ function fmtSalary(job, lang) {
   if (s.currency === 'JPY' && s.unit === 'YEAR') {
     if (lang === 'en') return `¥${n(s.min)}–${n(s.max)} / year`;
     const man = (v) => (v / 10000).toLocaleString('en-US');
-    return lang === 'ja' ? `年収 ${man(s.min)}〜${man(s.max)}万円` : `年薪 ${man(s.min)}〜${man(s.max)} 万日元`;
+    if (lang === 'ja') return `年収 ${man(s.min)}〜${man(s.max)}万円`;
+    const zhY = `年薪 ${man(s.min)}〜${man(s.max)} 万日元`;
+    return lang === 'hant' ? toHant(zhY) : zhY;
   }
   if (s.currency === 'JPY' && s.unit === 'HOUR') {
     if (lang === 'en') return `¥${n(s.min)}–${n(s.max)} / hour`;
-    return lang === 'ja' ? `時給 ${n(s.min)}〜${n(s.max)}円` : `时薪 ${n(s.min)}〜${n(s.max)} 日元`;
+    if (lang === 'ja') return `時給 ${n(s.min)}〜${n(s.max)}円`;
+    const zhH = `时薪 ${n(s.min)}〜${n(s.max)} 日元`;
+    return lang === 'hant' ? toHant(zhH) : zhH;
   }
   return `${s.currency} ${n(s.min)}–${n(s.max)} / ${s.unit.toLowerCase()}`;
 }
@@ -141,7 +173,7 @@ function card(job, lang) {
         </div>
         <p class="job-card__summary">${esc(j.summary)}</p>
         <div class="job-card__skills">${job.skills.map((s) => `<span class="skill-chip">${esc(s)}</span>`).join('')}</div>
-        <span class="job-card__more">${lang === 'en' ? 'View details' : lang === 'zh' ? '查看详情' : '詳細を見る'} ${SVG_ARROW}</span>
+        <span class="job-card__more">${lang === 'en' ? 'View details' : lang === 'ja' ? '詳細を見る' : lang === 'hant' ? '查看詳情' : '查看详情'} ${SVG_ARROW}</span>
       </a>`;
 }
 
@@ -151,6 +183,7 @@ function listingBlock(lang) {
     const empty = { ja: '現在募集中の求人はありません。<a href="contact.html">お問い合わせ</a>いただければ、非公開求人をご案内します。',
       en: 'No open positions right now. <a href="contact.html">Contact us</a> and we\'ll share confidential openings.',
       zh: '目前暂无公开在招职位。<a href="contact.html">联系我们</a>，我们将为您推荐未公开职位。' };
+    empty.hant = toHant(empty.zh);
     return `\n    <div class="job-empty">${empty[lang]}</div>\n    `;
   }
   const used = [...new Set(jobs.map((j) => j.category))];
@@ -201,7 +234,8 @@ function header(lang, assetBase, navBase, ls) {
       <div class="lang-switch" aria-label="Language">
         <a href="${ls.ja}" ${lang === 'ja' ? 'class="active" ' : ''}hreflang="ja" lang="ja">JA</a>
         <a href="${ls.en}" ${lang === 'en' ? 'class="active" ' : ''}hreflang="en" lang="en">EN</a>
-        <a href="${ls.zh}" ${lang === 'zh' ? 'class="active" ' : ''}hreflang="zh-Hans" lang="zh-Hans">中文</a>
+        <a href="${ls.zh}" ${lang === 'zh' ? 'class="active" ' : ''}hreflang="zh-Hans" lang="zh-Hans">简体</a>
+        <a href="${ls.hant}" ${lang === 'hant' ? 'class="active" ' : ''}hreflang="zh-Hant" lang="zh-Hant">繁體</a>
       </div>
       <button class="nav-toggle" aria-label="${attr(t.menu)}" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
@@ -249,16 +283,16 @@ function footer(lang, navBase) {
 /* ---- full detail page ---- */
 function detailPage(job, lang) {
   const t = T[lang]; const j = job[lang];
-  const dir = lang === 'ja' ? 'jobs' : `${lang}/jobs`;
+  const dir = DIR[lang] + 'jobs';
   const assetBase = lang === 'ja' ? '../' : '../../';
-  const navBase = lang === 'ja' ? '../' : '../';
+  const navBase = '../';
   const canon = BASE + dir + '/' + job.id + '.html';
-  const ls = lang === 'ja'
-    ? { ja: `${job.id}.html`, en: `../en/jobs/${job.id}.html`, zh: `../zh/jobs/${job.id}.html` }
-    : lang === 'en'
-      ? { ja: `../../jobs/${job.id}.html`, en: `${job.id}.html`, zh: `../../zh/jobs/${job.id}.html` }
-      : { ja: `../../jobs/${job.id}.html`, en: `../../en/jobs/${job.id}.html`, zh: `${job.id}.html` };
-  const alts = { ja: BASE + 'jobs/' + job.id + '.html', en: BASE + 'en/jobs/' + job.id + '.html', zh: BASE + 'zh/jobs/' + job.id + '.html' };
+  const up = lang === 'ja' ? '../' : '../../';
+  const ls = {}; const alts = {};
+  for (const L of LANGS) {
+    ls[L] = (L === lang) ? `${job.id}.html` : `${up}${DIR[L]}jobs/${job.id}.html`;
+    alts[L] = `${BASE}${DIR[L]}jobs/${job.id}.html`;
+  }
   const sal = salaryText(job, lang);
   const desc = j.summary;
   const mailBody = `${j.title} (${job.id})\n${canon}\n`;
@@ -316,6 +350,7 @@ function detailPage(job, lang) {
 <link rel="alternate" hreflang="ja" href="${alts.ja}">
 <link rel="alternate" hreflang="en" href="${alts.en}">
 <link rel="alternate" hreflang="zh-Hans" href="${alts.zh}">
+<link rel="alternate" hreflang="zh-Hant" href="${alts.hant}">
 <link rel="alternate" hreflang="x-default" href="${alts.ja}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tech Alliance Consultancy">
@@ -327,7 +362,7 @@ function detailPage(job, lang) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${attr(j.title)}">
 <meta name="twitter:image" content="${OG}">
-<link rel="stylesheet" href="${assetBase}css/style.css">
+<link rel="stylesheet" href="${assetBase}css/style.css?v=${ASSET_VER}">
 <script type="application/ld+json">
 ${jsonLd(job, lang)}
 </script>
@@ -342,7 +377,8 @@ ${main}
 
 ${footer(lang, navBase)}
 
-<script src="${assetBase}js/main.js"></script>
+<script src="${assetBase}js/main.js?v=${ASSET_VER}"></script>
+<script src="${assetBase}js/chatbot.js?v=${ASSET_VER}" defer></script>
 </body>
 </html>
 `;
@@ -359,11 +395,14 @@ function inject(file, lang) {
 inject('jobs.html', 'ja');
 inject('en/jobs.html', 'en');
 inject('zh/jobs.html', 'zh');
+/* zh-hant/jobs.html is created by build-zh-hant.js (run first via build-all.js);
+   skip quietly if that step hasn't run yet. */
+if (fs.existsSync(path.join(ROOT, 'zh-hant', 'jobs.html'))) inject('zh-hant/jobs.html', 'hant');
 
 /* ---- 2) generate detail pages ---- */
 let count = 0;
 for (const lang of LANGS) {
-  const outDir = path.join(ROOT, lang === 'ja' ? 'jobs' : `${lang}/jobs`);
+  const outDir = path.join(ROOT, DIR[lang] + 'jobs');
   fs.mkdirSync(outDir, { recursive: true });
   for (const job of jobs) {
     fs.writeFileSync(path.join(outDir, job.id + '.html'), detailPage(job, lang));
@@ -371,28 +410,7 @@ for (const lang of LANGS) {
   }
 }
 
-/* ---- 3) refresh sitemap job entries ---- */
-const smPath = path.join(ROOT, 'sitemap.xml');
-if (fs.existsSync(smPath)) {
-  let sm = fs.readFileSync(smPath, 'utf8');
-  // drop existing detail-page url blocks (loc contains /jobs/)
-  sm = sm.replace(/\s*<url>(?:(?!<\/url>)[\s\S])*?<loc>[^<]*\/jobs\/[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
-  const rows = [];
-  for (const job of jobs) {
-    const locs = { ja: `${BASE}jobs/${job.id}.html`, en: `${BASE}en/jobs/${job.id}.html`, zh: `${BASE}zh/jobs/${job.id}.html` };
-    for (const lang of ['ja', 'en', 'zh']) {
-      rows.push('  <url>');
-      rows.push(`    <loc>${locs[lang]}</loc>`);
-      rows.push(`    <xhtml:link rel="alternate" hreflang="ja" href="${locs.ja}"/>`);
-      rows.push(`    <xhtml:link rel="alternate" hreflang="en" href="${locs.en}"/>`);
-      rows.push(`    <xhtml:link rel="alternate" hreflang="zh-Hans" href="${locs.zh}"/>`);
-      rows.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${locs.ja}"/>`);
-      rows.push('    <changefreq>weekly</changefreq>');
-      rows.push('  </url>');
-    }
-  }
-  sm = sm.replace('</urlset>', rows.join('\n') + '\n</urlset>');
-  fs.writeFileSync(smPath, sm);
-}
+/* Sitemap is generated separately by scripts/build-sitemap.js (run via
+   build-all.js) so every language is covered from one place. */
 
-console.log(`Jobs build complete: ${jobs.length} open job(s), ${count} detail pages generated (ja/en/zh).`);
+console.log(`Jobs build complete: ${jobs.length} open job(s), ${count} detail pages generated (ja/en/zh/zh-hant).`);
